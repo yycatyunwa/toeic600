@@ -1,0 +1,1776 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>多益 600 分衝刺字彙庫｜1 個月聽讀＋場景主題訓練營</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy-bg: #263B5E;
+      --blue-bright: #8FD7EA;
+      --sky-blue: #82B8D9;
+      --white: #F7F9FC;
+      --purple: #B9A7D8;
+      --ink: #1B2942;
+      --card-surface: #F7F9FC;
+      --border-w: 3px;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-pill: 999px;
+      --shadow-solid: 4px 4px 0px #142036;
+      --shadow-sm: 2px 2px 0px #142036;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 76px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      background-color: var(--navy-bg);
+      color: var(--ink);
+      font-family: "Huninn", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+      outline: 3px solid var(--blue-bright);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 12px;
+      background: var(--blue-bright);
+      color: var(--ink);
+      border: var(--border-w) solid var(--ink);
+      border-radius: var(--radius-pill);
+      padding: 8px 16px;
+      font-weight: 700;
+      z-index: 1000;
+    }
+    .skip-link:focus { left: 12px; }
+
+    /* Sticky Top Navbar */
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background-color: var(--navy-bg);
+      border-bottom: var(--border-w) solid var(--blue-bright);
+      padding: 10px 14px;
+    }
+
+    .nav-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--blue-bright);
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-pill);
+      padding: 5px 14px;
+      font-weight: 900;
+      font-size: 0.95rem;
+      white-space: nowrap;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 2px 0;
+      scrollbar-width: none;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
+
+    .nav-links a {
+      background-color: var(--white);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-pill);
+      padding: 4px 12px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    .nav-links a:hover {
+      background-color: var(--blue-bright);
+      transform: translateY(-2px);
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 22px 16px 68px;
+    }
+
+    section { margin-bottom: 40px; }
+
+    /* Hero Card */
+    .hero-card {
+      background-color: var(--white);
+      border: var(--border-w) solid var(--ink);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px 0;
+      box-shadow: var(--shadow-solid);
+      overflow: hidden;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 12px;
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
+      font-weight: 700;
+      background-color: var(--white);
+      color: var(--ink);
+    }
+    .badge-bright { background-color: var(--blue-bright); }
+    .badge-sky { background-color: var(--sky-blue); }
+    .badge-purple { background-color: var(--purple); }
+    .badge-navy { background-color: var(--navy-bg); color: var(--white); }
+
+    .hero-title {
+      font-size: clamp(1.8rem, 4.8vw, 2.55rem);
+      font-weight: 900;
+      line-height: 1.25;
+      margin-bottom: 8px;
+      color: var(--navy-bg);
+    }
+
+    .hero-subtitle {
+      font-size: 0.98rem;
+      margin-bottom: 18px;
+      max-width: 720px;
+    }
+
+    /* Progress Dashboard */
+    .progress-dashboard {
+      background-color: var(--navy-bg);
+      color: var(--white);
+      border: var(--border-w) solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+
+    .prog-top-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .prog-track {
+      width: 100%;
+      height: 22px;
+      background-color: var(--white);
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+
+    .prog-fill {
+      height: 100%;
+      width: 0%;
+      background-color: var(--blue-bright);
+      border-right: 2.5px solid var(--ink);
+      transition: width 0.3s ease;
+    }
+
+    .week-mini-summary {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    @media (min-width: 680px) {
+      .week-mini-summary { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .wk-summary-pill {
+      background-color: var(--white);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      padding: 8px 10px;
+      font-size: 0.82rem;
+    }
+
+    .hero-illustration {
+      margin: 6px -20px 0;
+      border-top: var(--border-w) solid var(--ink);
+      background-color: var(--sky-blue);
+      line-height: 0;
+    }
+    .hero-illustration svg { width: 100%; height: auto; display: block; }
+
+    /* Section Header (on Navy Background) */
+    .sec-header {
+      margin-bottom: 16px;
+      color: var(--white);
+    }
+    .sec-kicker {
+      display: inline-block;
+      background-color: var(--purple);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-pill);
+      padding: 2px 12px;
+      font-size: 0.75rem;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+    .sec-title {
+      font-size: 1.5rem;
+      font-weight: 900;
+      line-height: 1.3;
+      color: var(--white);
+    }
+    .sec-desc {
+      font-size: 0.92rem;
+      margin-top: 4px;
+      color: var(--blue-bright);
+    }
+
+    .card {
+      background-color: var(--white);
+      color: var(--ink);
+      border: var(--border-w) solid var(--ink);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      box-shadow: var(--shadow-solid);
+    }
+
+    /* Voice Control Bar */
+    .voice-bar {
+      background-color: var(--purple);
+      color: var(--ink);
+      border: var(--border-w) solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .voice-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .form-control {
+      background-color: var(--white);
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      padding: 6px 10px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--ink);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background-color: var(--navy-bg);
+      color: var(--white);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-pill);
+      padding: 8px 15px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.12s ease, background-color 0.12s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn:active { transform: translateY(0); }
+    .btn-bright { background-color: var(--blue-bright); color: var(--ink); }
+    .btn-sky { background-color: var(--sky-blue); color: var(--ink); }
+    .btn-purple { background-color: var(--purple); color: var(--ink); }
+    .btn-white { background-color: var(--white); color: var(--ink); }
+    .btn-sm { padding: 4px 10px; font-size: 0.8rem; }
+
+    /* Mode Switcher Tabs (1-Month Weekly vs Thematic Categories) */
+    .view-mode-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .mode-tab-btn {
+      flex: 1 1 220px;
+      background-color: var(--white);
+      color: var(--ink);
+      border: var(--border-w) solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 900;
+      cursor: pointer;
+      text-align: center;
+      box-shadow: var(--shadow-solid);
+      transition: transform 0.12s ease, background-color 0.12s ease;
+    }
+    .mode-tab-btn:hover { background-color: var(--sky-blue); }
+    .mode-tab-btn[aria-selected="true"] {
+      background-color: var(--blue-bright);
+      color: var(--ink);
+      transform: translateY(-2px);
+    }
+
+    /* 4-Week Selector Grid */
+    .week-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    @media (min-width: 720px) {
+      .week-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .week-btn {
+      background-color: var(--white);
+      border: 2.5px solid var(--ink);
+      border-radius: 16px;
+      padding: 10px 12px;
+      font-family: inherit;
+      color: var(--ink);
+      cursor: pointer;
+      text-align: left;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.12s ease, background-color 0.12s ease;
+    }
+    .week-btn:hover { background-color: var(--sky-blue); }
+    .week-btn[aria-selected="true"] {
+      background-color: var(--purple);
+      color: var(--ink);
+      transform: translateY(-2px);
+    }
+    .week-btn-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 900;
+      font-size: 0.98rem;
+    }
+    .week-btn-sub {
+      font-size: 0.76rem;
+      margin-top: 3px;
+      font-weight: 700;
+    }
+    .mini-bar {
+      height: 7px;
+      background-color: var(--navy-bg);
+      border: 1.5px solid var(--ink);
+      border-radius: 999px;
+      margin-top: 6px;
+      overflow: hidden;
+    }
+    .mini-bar-fill {
+      height: 100%;
+      background-color: var(--blue-bright);
+    }
+
+    /* Weekday vs Weekend Schedule Bar */
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+      background-color: var(--navy-bg);
+      padding: 12px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--ink);
+    }
+    @media (min-width: 720px) {
+      .schedule-grid { grid-template-columns: repeat(7, 1fr); }
+    }
+
+    .day-pill-btn {
+      background-color: var(--white);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      padding: 8px 8px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      cursor: pointer;
+      text-align: center;
+      transition: background-color 0.12s ease;
+    }
+    .day-pill-btn.is-weekend {
+      background-color: var(--purple);
+    }
+    .day-pill-btn[aria-pressed="true"] {
+      background-color: var(--blue-bright);
+      font-weight: 900;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Theme Category Tabs */
+    .theme-tabs-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .theme-tab-btn {
+      background-color: var(--white);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-pill);
+      padding: 7px 14px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.12s ease, background-color 0.12s ease;
+    }
+    .theme-tab-btn:hover {
+      background-color: var(--sky-blue);
+      transform: translateY(-2px);
+    }
+    .theme-tab-btn[aria-selected="true"] {
+      background-color: var(--blue-bright);
+      font-weight: 900;
+    }
+
+    @keyframes gentleBounce {
+      0% { transform: scale(0.988) translateY(5px); opacity: 0.78; }
+      60% { transform: scale(1.004) translateY(-2px); opacity: 1; }
+      100% { transform: scale(1) translateY(0); opacity: 1; }
+    }
+    .animate-bounce {
+      animation: gentleBounce 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Word Cards */
+    .week-detail-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 2px dashed var(--ink);
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .word-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 720px) {
+      .word-list { grid-template-columns: 1fr 1fr; }
+    }
+
+    .word-card {
+      background-color: var(--white);
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .word-card.is-mastered {
+      background-color: var(--sky-blue);
+    }
+
+    .word-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .word-main {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px;
+    }
+    .word-en {
+      font-size: 1.24rem;
+      font-weight: 900;
+      color: var(--navy-bg);
+    }
+    .word-pos {
+      font-size: 0.76rem;
+      font-weight: 700;
+      background-color: var(--purple);
+      border: 1.5px solid var(--ink);
+      border-radius: var(--radius-pill);
+      padding: 0 8px;
+    }
+    .word-cat-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      background-color: var(--blue-bright);
+      border: 1.5px solid var(--ink);
+      border-radius: var(--radius-pill);
+      padding: 0 8px;
+    }
+    .word-zh {
+      font-size: 0.96rem;
+      font-weight: 700;
+    }
+    .word-ex {
+      font-size: 0.86rem;
+      background-color: #FFFFFF;
+      border: 1.5px solid var(--ink);
+      border-radius: 10px;
+      padding: 6px 10px;
+    }
+
+    .word-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .master-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .master-check input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--navy-bg);
+      cursor: pointer;
+    }
+
+    /* Interactive Quiz Area */
+    .quiz-setup {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      background-color: var(--sky-blue);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+
+    .quiz-box {
+      background-color: var(--navy-bg);
+      color: var(--white);
+      border: var(--border-w) solid var(--ink);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+    }
+
+    .quiz-prompt-card {
+      background-color: var(--white);
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .quiz-options {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    @media (min-width: 600px) {
+      .quiz-options { grid-template-columns: 1fr 1fr; }
+    }
+
+    .opt-btn {
+      background-color: var(--white);
+      border: 2.5px solid var(--ink);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--ink);
+      text-align: left;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.1s ease, background-color 0.1s ease;
+    }
+    .opt-btn:hover:not(:disabled) {
+      background-color: var(--blue-bright);
+      transform: translateY(-2px);
+    }
+    .opt-btn.opt-correct {
+      background-color: var(--blue-bright);
+      color: var(--ink);
+    }
+    .opt-btn.opt-wrong {
+      background-color: var(--purple);
+      text-decoration: line-through;
+    }
+
+    .quiz-feedback {
+      background-color: var(--white);
+      color: var(--ink);
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      font-size: 0.92rem;
+    }
+
+    /* Mock Score Log */
+    .score-form {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      background-color: var(--sky-blue);
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+    @media (min-width: 680px) {
+      .score-form {
+        grid-template-columns: 140px 110px 110px 1fr auto;
+        align-items: end;
+      }
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 2px solid var(--ink);
+      border-radius: var(--radius-md);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 500px;
+    }
+    th, td {
+      padding: 9px 12px;
+      border-bottom: 2px solid var(--ink);
+      text-align: left;
+      font-size: 0.9rem;
+    }
+    th { background-color: var(--purple); font-weight: 900; }
+    tr:last-child td { border-bottom: none; }
+
+    .site-footer {
+      border-top: var(--border-w) solid var(--blue-bright);
+      background-color: var(--navy-bg);
+      color: var(--white);
+      padding: 24px 16px;
+      text-align: center;
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳到主要內容</a>
+
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a href="#top" class="brand-pill">
+        <span>🎧</span>
+        <span>多益 600 分 1 個月衝刺營</span>
+      </a>
+      <nav class="nav-links" aria-label="功能區塊導覽">
+        <a href="#vocab-studio">平日背單字／主題分類</a>
+        <a href="#interactive-quiz">聽力＆字義測驗</a>
+        <a href="#mock-scores">模考分數紀錄</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <!-- Hero & Progress Dashboard -->
+    <section id="top" aria-labelledby="hero-title">
+      <div class="hero-card">
+        <div class="hero-badges">
+          <span class="badge badge-bright">🎯 420 分 → 目標 600 分</span>
+          <span class="badge badge-purple">📅 1 個月密集衝刺（4 週 × 120 字）</span>
+          <span class="badge badge-sky">🗂️ 平日背單字＋假日複習盤點</span>
+          <span class="badge badge-navy">🔊 支援美／英／澳發音朗讀</span>
+        </div>
+
+        <h1 id="hero-title" class="hero-title">多益 600 分衝刺字彙庫</h1>
+        <p class="hero-subtitle">
+          將 480 個必考核心字彙濃縮為<strong>「1 個月密集節奏」</strong>：週一至週五每天攻克 24 字，週六、週日專攻未熟單字連播與測驗盤點；同時提供<strong>「旅遊、機場、交通、藥局、辦公室」</strong>等 10 大主題分類頁籤，隨時按情境集中特訓。
+        </p>
+
+        <div class="progress-dashboard" role="region" aria-label="總學習進度總覽">
+          <div class="prog-top-row">
+            <div>
+              <strong style="font-size:1.05rem;">1 個月總精熟進度：</strong>
+              <span id="total-mastered-text" style="font-weight:900; font-size:1.15rem; color:#8FD7EA;">0 / 480 字（0%）</span>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <span class="badge badge-bright" id="completed-weeks-badge">已完成週數：0 / 4 週</span>
+              <button type="button" class="btn btn-white btn-sm" id="reset-progress-btn">↺ 重設打勾進度</button>
+            </div>
+          </div>
+
+          <div class="prog-track" role="progressbar" id="total-progress-bar" aria-valuemin="0" aria-valuemax="480" aria-valuenow="0">
+            <div class="prog-fill" id="total-progress-fill"></div>
+          </div>
+
+          <div class="week-mini-summary">
+            <div class="wk-summary-pill" style="background-color:#8FD7EA;">
+              <strong>Week 1（差旅消費）</strong>
+              <div id="wk1-stat">0 / 120 字已精熟</div>
+            </div>
+            <div class="wk-summary-pill" style="background-color:#82B8D9;">
+              <strong>Week 2（動詞修飾）</strong>
+              <div id="wk2-stat">0 / 120 字已精熟</div>
+            </div>
+            <div class="wk-summary-pill" style="background-color:#B9A7D8;">
+              <strong>Week 3（商業營運）</strong>
+              <div id="wk3-stat">0 / 120 字已精熟</div>
+            </div>
+            <div class="wk-summary-pill" style="background-color:#F7F9FC;">
+              <strong>Week 4（高分衝刺）</strong>
+              <div id="wk4-stat">0 / 120 字已精熟</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inline SVG Study Illustration -->
+        <div class="hero-illustration">
+          <svg viewBox="0 0 900 180" role="img" aria-label="多益一個月衝刺插畫：海軍藍夜讀檯燈、單字卡、耳機聽力與 600 分目標">
+            <rect width="900" height="180" fill="#82B8D9" />
+            <rect x="0" y="138" width="900" height="42" fill="#263B5E" stroke="#1B2942" stroke-width="3" />
+            <!-- 單字閃卡堆 -->
+            <g transform="translate(88, 48)">
+              <rect x="14" y="0" width="150" height="90" rx="14" fill="#B9A7D8" stroke="#1B2942" stroke-width="3" />
+              <rect x="0" y="10" width="150" height="90" rx="14" fill="#F7F9FC" stroke="#1B2942" stroke-width="3" />
+              <text x="75" y="50" text-anchor="middle" font-size="18" font-weight="900" fill="#263B5E">30 DAYS</text>
+              <rect x="28" y="64" width="94" height="14" rx="7" fill="#8FD7EA" stroke="#1B2942" stroke-width="2" />
+            </g>
+            <!-- 耳機與聲波 -->
+            <g transform="translate(365, 28)">
+              <path d="M25 75 v-15 a45 45 0 0 1 90 0 v15" fill="none" stroke="#1B2942" stroke-width="5" stroke-linecap="round" />
+              <rect x="12" y="64" width="24" height="42" rx="10" fill="#263B5E" stroke="#1B2942" stroke-width="3" />
+              <rect x="104" y="64" width="24" height="42" rx="10" fill="#263B5E" stroke="#1B2942" stroke-width="3" />
+              <line x1="56" y1="78" x2="56" y2="96" stroke="#F7F9FC" stroke-width="3.5" stroke-linecap="round" />
+              <line x1="70" y1="66" x2="70" y2="104" stroke="#8FD7EA" stroke-width="3.5" stroke-linecap="round" />
+              <line x1="84" y1="76" x2="84" y2="96" stroke="#F7F9FC" stroke-width="3.5" stroke-linecap="round" />
+            </g>
+            <!-- 目標旗幟與咖啡杯 -->
+            <g transform="translate(615, 56)">
+              <rect x="0" y="26" width="56" height="56" rx="12" fill="#B9A7D8" stroke="#1B2942" stroke-width="3" />
+              <path d="M56 38 h12 a10 10 0 0 1 0 24 h-12" fill="none" stroke="#1B2942" stroke-width="3" />
+              <line x1="122" y1="0" x2="122" y2="82" stroke="#1B2942" stroke-width="3" stroke-linecap="round" />
+              <polygon points="122,4 205,22 122,40" fill="#8FD7EA" stroke="#1B2942" stroke-width="3" stroke-linejoin="round" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Vocabulary Studio -->
+    <section id="vocab-studio" aria-labelledby="vocab-heading">
+      <div class="sec-header">
+        <span class="sec-kicker">1-MONTH SCHEDULE & SCENARIO TABS</span>
+        <h2 id="vocab-heading" class="sec-title">單字訓練室：1 個月進度＆主題分類頁籤</h2>
+        <p class="sec-desc">可切換「1 個月週次（平日背單字＋假日盤點）」或「主題式場景分類（旅遊、機場、交通、藥局、辦公室…）」。</p>
+      </div>
+
+      <!-- 語音設定列 -->
+      <div class="voice-bar" role="region" aria-label="語音朗讀設定">
+        <div style="font-weight:900;">🔊 多益三國口音發音朗讀設定</div>
+        <div class="voice-controls">
+          <label for="accent-select" style="font-size:0.85rem; font-weight:700;">口音：</label>
+          <select id="accent-select" class="form-control">
+            <option value="en-US">🇺🇸 美式英語 (en-US)</option>
+            <option value="en-GB">🇬🇧 英式英語 (en-GB)</option>
+            <option value="en-AU">🇦🇺 澳式英語 (en-AU)</option>
+          </select>
+
+          <label for="rate-select" style="font-size:0.85rem; font-weight:700;">語速：</label>
+          <select id="rate-select" class="form-control">
+            <option value="0.75">0.75x 慢速聽清</option>
+            <option value="0.95" selected>1.0x 標準考試語速</option>
+            <option value="1.15">1.15x 挑戰快語速</option>
+          </select>
+
+          <button type="button" class="btn btn-white btn-sm" id="test-voice-btn">試聽發音</button>
+        </div>
+      </div>
+
+      <!-- 檢視模式切換頁籤 -->
+      <div class="view-mode-tabs" role="tablist" aria-label="切換學習檢視模式">
+        <button type="button" class="mode-tab-btn" role="tab" id="tab-mode-weekly" aria-selected="true" data-view="weekly">
+          📅 1 個月讀書計畫（平日背單字／假日盤點）
+        </button>
+        <button type="button" class="mode-tab-btn" role="tab" id="tab-mode-theme" aria-selected="false" data-view="theme">
+          🏷️ 主題式場景分類（旅遊／機場／交通／藥局／辦公室…）
+        </button>
+      </div>
+
+      <!-- 模式 A：1 個月 4 週切換 -->
+      <div id="weekly-nav-container">
+        <div class="week-grid" id="week-grid" role="tablist" aria-label="選擇第 1 至第 4 週"></div>
+        <div class="schedule-grid" id="daily-schedule-grid" aria-label="本週平日與假日分配"></div>
+      </div>
+
+      <!-- 模式 B：主題式場景分類頁籤 -->
+      <div id="theme-nav-container" style="display:none;">
+        <div class="theme-tabs-grid" id="theme-tabs-grid" role="tablist" aria-label="選擇主題式場景分類"></div>
+      </div>
+
+      <!-- 單字列表面板 -->
+      <div class="card" id="vocab-panel" role="tabpanel">
+        <div class="week-detail-head">
+          <div>
+            <span class="badge badge-purple" id="panel-badge">第 1 週｜衝 400+ 基礎與生活差旅</span>
+            <h3 id="panel-title" style="font-size:1.3rem; font-weight:900; margin-top:6px;">Week 1</h3>
+            <p id="panel-desc" style="font-size:0.9rem; margin-top:2px;"></p>
+          </div>
+          <div style="text-align:right;">
+            <div class="badge badge-sky" id="panel-count-badge">本區進度：0 / 120</div>
+            <div style="margin-top:8px; display:flex; gap:6px; justify-content:flex-end; flex-wrap:wrap;">
+              <button type="button" class="btn btn-bright btn-sm" id="play-list-all-btn">▶ 連播本區未熟單字</button>
+              <button type="button" class="btn btn-white btn-sm" id="stop-audio-btn">■ 停止播放</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-sm filter-btn" data-filter="all">全部顯示</button>
+            <button type="button" class="btn btn-white btn-sm filter-btn" data-filter="unmastered">只看未打勾（假日複習）</button>
+            <button type="button" class="btn btn-white btn-sm filter-btn" data-filter="mastered">已精熟</button>
+          </div>
+          <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+            <input type="search" id="word-search-input" class="form-control" placeholder="搜尋單字或中文..." aria-label="搜尋目前清單單字或中文" />
+            <button type="button" class="btn btn-purple btn-sm" id="check-all-btn">本區全選／取消</button>
+          </div>
+        </div>
+
+        <div class="word-list" id="word-list"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Quiz Section -->
+    <section id="interactive-quiz" aria-labelledby="quiz-heading">
+      <div class="sec-header">
+        <span class="sec-kicker">LISTENING & VOCAB QUIZ</span>
+        <h2 id="quiz-heading" class="sec-title">互動測驗＆假日盤點驗收</h2>
+        <p class="sec-desc">支援「聽音辨字（美/英/澳口音）」與「英選中／中選英」，可指定本週、特定主題或未精熟單字出題。</p>
+      </div>
+
+      <div class="card">
+        <div class="quiz-setup">
+          <div>
+            <label for="quiz-scope" style="font-size:0.8rem; font-weight:700; display:block;">出題範圍</label>
+            <select id="quiz-scope" class="form-control">
+              <option value="current">目前畫面顯示的單字清單</option>
+              <option value="week1">Week 1（120 字）</option>
+              <option value="week2">Week 2（120 字）</option>
+              <option value="week3">Week 3（120 字）</option>
+              <option value="week4">Week 4（120 字）</option>
+              <option value="unmastered">全部未精熟單字（假日盤點）</option>
+              <option value="all">全部 480 個單字</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="quiz-mode" style="font-size:0.8rem; font-weight:700; display:block;">測驗模式</label>
+            <select id="quiz-mode" class="form-control">
+              <option value="listening">🎧 聽力模式：聽發音選中文意思</option>
+              <option value="en2zh">📖 閱讀模式：看英文選中文意思</option>
+              <option value="zh2en">✍️ 拼字辨識：看中文選英文單字</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="quiz-count" style="font-size:0.8rem; font-weight:700; display:block;">題數</label>
+            <select id="quiz-count" class="form-control">
+              <option value="5">5 題快測</option>
+              <option value="10" selected>10 題標準</option>
+              <option value="20">20 題假日盤點</option>
+            </select>
+          </div>
+
+          <div style="align-self:end;">
+            <button type="button" class="btn" id="start-quiz-btn">🚀 開始新測驗</button>
+          </div>
+        </div>
+
+        <div id="quiz-stage" class="quiz-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+            <span class="badge badge-white" id="quiz-progress-badge">第 1 / 10 題</span>
+            <span class="badge badge-bright" id="quiz-score-badge">目前得分：0</span>
+          </div>
+
+          <div class="quiz-prompt-card" id="quiz-prompt-card"></div>
+          <div class="quiz-options" id="quiz-options"></div>
+          <div class="quiz-feedback" id="quiz-feedback" style="display:none;"></div>
+
+          <div style="display:flex; justify-content:flex-end; gap:8px;">
+            <button type="button" class="btn btn-purple" id="next-question-btn" style="display:none;">下一題 →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mock Test Score Log -->
+    <section id="mock-scores" aria-labelledby="scores-heading">
+      <div class="sec-header">
+        <span class="sec-kicker">SCORE TRACKER</span>
+        <h2 id="scores-heading" class="sec-title">模擬考分數紀錄（420 → 600+）</h2>
+        <p class="sec-desc">記錄每週模考與測驗成績，追蹤從 420 分衝向 600 分的成長曲線。</p>
+      </div>
+
+      <div class="card">
+        <form id="score-form" class="score-form">
+          <div>
+            <label for="score-date" style="font-size:0.78rem; font-weight:700; display:block;">測驗日期</label>
+            <input type="date" id="score-date" class="form-control" style="width:100%;" required />
+          </div>
+          <div>
+            <label for="score-l" style="font-size:0.78rem; font-weight:700; display:block;">聽力 (5–495)</label>
+            <input type="number" id="score-l" min="5" max="495" step="5" class="form-control" style="width:100%;" placeholder="220" required />
+          </div>
+          <div>
+            <label for="score-r" style="font-size:0.78rem; font-weight:700; display:block;">閱讀 (5–495)</label>
+            <input type="number" id="score-r" min="5" max="495" step="5" class="form-control" style="width:100%;" placeholder="200" required />
+          </div>
+          <div>
+            <label for="score-note" style="font-size:0.78rem; font-weight:700; display:block;">題庫來源／檢討筆記</label>
+            <input type="text" id="score-note" class="form-control" style="width:100%;" placeholder="例如：Week 2 假日模考" required />
+          </div>
+          <button type="submit" class="btn">＋ 紀錄成績</button>
+        </form>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>日期</th>
+                <th>聽力</th>
+                <th>閱讀</th>
+                <th>總分</th>
+                <th>備註</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="score-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <strong>多益 600 分衝刺字彙庫｜1 個月聽讀＋主題分類訓練營</strong>
+    <p style="margin-top:4px; color:#8FD7EA;">所有打勾進度與模擬考分數皆自動保存在本機瀏覽器（localStorage）中。</p>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var WEEKS_DATA = [{"week": 1, "tier": "第 1 週｜衝 400+ 基礎與生活差旅", "title": "Week 1｜旅遊、機場、交通、藥局與日常消費（120 字）", "desc": "平日（週一～週五）每天 24 字，假日（週六～週日）進行本週 120 字總複習與錯題盤點。", "daily_plan": [{"day": "週一 (Mon)", "range": [0, 24], "focus": "機場航空與交通通勤（第 1–24 字）"}, {"day": "週二 (Tue)", "range": [24, 48], "focus": "旅遊住宿與藥局醫療（第 25–48 字）"}, {"day": "週三 (Wed)", "range": [48, 72], "focus": "餐飲消費與財務付款（第 49–72 字）"}, {"day": "週四 (Thu)", "range": [72, 96], "focus": "辦公室日常與設備（第 73–96 字）"}, {"day": "週五 (Fri)", "range": [96, 120], "focus": "文件行政與溝通基礎（第 97–120 字）"}, {"day": "週六 (Sat)", "range": [0, 120], "focus": "【假日複習】篩選「只看未打勾」+ 連播發音跟讀"}, {"day": "週日 (Sun)", "range": [0, 120], "focus": "【假日盤點】進行本週 20 題聽力＆字義驗收測驗"}], "words": [{"w": "passenger", "pos": "n.", "zh": "乘客", "cat": "交通通勤", "ex": "All passengers should wear a mask on the train."}, {"w": "destination", "pos": "n.", "zh": "目的地；終點", "cat": "旅遊住宿", "ex": "Paris is a popular tourist destination in Europe."}, {"w": "flight", "pos": "n.", "zh": "班機；航程", "cat": "機場航空", "ex": "I booked a flight to London for next week."}, {"w": "vehicle", "pos": "n.", "zh": "車輛；交通工具", "cat": "交通通勤", "ex": "The road is closed to all vehicles."}, {"w": "fare", "pos": "n.", "zh": "車票價；車資", "cat": "交通通勤", "ex": "How much is the fare to Kaohsiung?"}, {"w": "route", "pos": "n.", "zh": "路線；途徑", "cat": "交通通勤", "ex": "She took the scenic route to San Francisco."}, {"w": "departure", "pos": "n.", "zh": "出發；離開", "cat": "機場航空", "ex": "The flight's departure was delayed due to weather."}, {"w": "customs", "pos": "n.", "zh": "海關", "cat": "機場航空", "ex": "The shipment was delayed at customs for inspection."}, {"w": "terminal", "pos": "n.", "zh": "航廈；終端機", "cat": "機場航空", "ex": "The passengers waited at the terminal for their flight."}, {"w": "tour", "pos": "n./v.", "zh": "參觀；遊覽", "cat": "旅遊住宿", "ex": "We went on a guided tour of the historical city."}, {"w": "layover", "pos": "n.", "zh": "轉機停留；短暫停留", "cat": "機場航空", "ex": "During his layover in Tokyo, he checked business emails."}, {"w": "commuter", "pos": "n.", "zh": "通勤者", "cat": "交通通勤", "ex": "The train is always packed with commuters during rush hours."}, {"w": "commute", "pos": "v.", "zh": "通勤", "cat": "交通通勤", "ex": "I commute 30 minutes to work every day."}, {"w": "transit", "pos": "n.", "zh": "運輸；輸送", "cat": "交通通勤", "ex": "The transit system in the city is efficient and reliable."}, {"w": "transportation", "pos": "n.", "zh": "運輸；交通工具", "cat": "交通通勤", "ex": "Public transportation is a cost-effective way to travel."}, {"w": "depart", "pos": "v.", "zh": "啟程；出發", "cat": "機場航空", "ex": "The train will depart from platform six at 2 P.M."}, {"w": "transfer", "pos": "v./n.", "zh": "轉乘；轉移；調部門", "cat": "交通通勤", "ex": "We were transferred from one bus to another."}, {"w": "itinerary", "pos": "n.", "zh": "預定行程；行程安排", "cat": "旅遊住宿", "ex": "The travel agency provided us with a detailed itinerary."}, {"w": "excursion", "pos": "n.", "zh": "短程旅行", "cat": "旅遊住宿", "ex": "We went on an excursion to the nearby waterfall."}, {"w": "overseas", "pos": "adj./adv.", "zh": "海外的；在海外", "cat": "機場航空", "ex": "She went on an overseas business trip last month."}, {"w": "declare", "pos": "v.", "zh": "申報；宣布", "cat": "機場航空", "ex": "Travelers must declare any goods over the duty-free limit."}, {"w": "valid", "pos": "adj.", "zh": "有效力的；有根據的", "cat": "機場航空", "ex": "Make sure your passport is valid before traveling."}, {"w": "adjacent", "pos": "adj.", "zh": "鄰近的", "cat": "旅遊住宿", "ex": "The new hotel is adjacent to the shopping mall."}, {"w": "portable", "pos": "adj.", "zh": "便於攜帶的", "cat": "旅遊住宿", "ex": "The laptop is lightweight and highly portable."}, {"w": "lobby", "pos": "n.", "zh": "大廳；門廊", "cat": "旅遊住宿", "ex": "I met him in the hotel lobby last Monday."}, {"w": "accommodation", "pos": "n.", "zh": "住宿", "cat": "旅遊住宿", "ex": "Accommodations will be provided for the business trip."}, {"w": "facility", "pos": "n.", "zh": "設施；場所", "cat": "旅遊住宿", "ex": "The theme park is the area's most popular tourist facility."}, {"w": "venue", "pos": "n.", "zh": "會場；舉辦地點", "cat": "旅遊住宿", "ex": "The concert will be held at a popular venue in the city."}, {"w": "reservation", "pos": "n.", "zh": "預訂", "cat": "旅遊住宿", "ex": "I'd like to make a reservation for eight people at 6 tonight."}, {"w": "reserve", "pos": "v./n.", "zh": "預訂；保留", "cat": "旅遊住宿", "ex": "Please reserve a seat for me on the next flight."}, {"w": "book", "pos": "v.", "zh": "預訂", "cat": "旅遊住宿", "ex": "I would like to book a table for four at 7 P.M. tomorrow."}, {"w": "complimentary", "pos": "adj.", "zh": "免費贈送的", "cat": "旅遊住宿", "ex": "The hotel provides complimentary breakfast."}, {"w": "amenities", "pos": "n.", "zh": "便利設施", "cat": "旅遊住宿", "ex": "You'll have access to all the amenities in the building."}, {"w": "reception", "pos": "n.", "zh": "接待處；歡迎會", "cat": "旅遊住宿", "ex": "The president gave a reception for the visiting guests."}, {"w": "tenant", "pos": "n.", "zh": "房客；承租人", "cat": "旅遊住宿", "ex": "The landlord found a new tenant for the apartment."}, {"w": "rent", "pos": "v./n.", "zh": "租；租金", "cat": "旅遊住宿", "ex": "We rented a car for the business trip."}, {"w": "clinic", "pos": "n.", "zh": "診所", "cat": "藥局醫療", "ex": "I'm going to the clinic to get a flu shot."}, {"w": "pharmacy", "pos": "n.", "zh": "藥房；藥局", "cat": "藥局醫療", "ex": "You can pick up your medicines at the pharmacy next door."}, {"w": "appointment", "pos": "n.", "zh": "預約；任命", "cat": "藥局醫療", "ex": "I'll miss the meeting due to a doctor's appointment."}, {"w": "medical", "pos": "adj.", "zh": "醫療的；醫學的", "cat": "藥局醫療", "ex": "The patient received medical treatment for his condition."}, {"w": "prescribe", "pos": "v.", "zh": "開處方；開藥方", "cat": "藥局醫療", "ex": "The doctor will prescribe medication to treat the infection."}, {"w": "relieve", "pos": "v.", "zh": "緩解；減輕", "cat": "藥局醫療", "ex": "The drugs can help to relieve the pain."}, {"w": "physical", "pos": "adj.", "zh": "身體的；實體的", "cat": "藥局醫療", "ex": "Regular exercise is important for maintaining physical health."}, {"w": "harmful", "pos": "adj.", "zh": "有害的", "cat": "藥局醫療", "ex": "Smoking is harmful to your health."}, {"w": "prevent", "pos": "v.", "zh": "預防；阻止", "ex": "Regular exercise can help prevent certain diseases.", "cat": "藥局醫療"}, {"w": "emergency", "pos": "n.", "zh": "緊急情況", "cat": "藥局醫療", "ex": "In case of an emergency, please call the emergency hotline."}, {"w": "insurance", "pos": "n.", "zh": "保險", "cat": "藥局醫療", "ex": "Our employees are all entitled to receive health insurance."}, {"w": "precaution", "pos": "n.", "zh": "預防措施", "cat": "藥局醫療", "ex": "Taking precautions can help prevent accidents."}, {"w": "cashier", "pos": "n.", "zh": "收銀員", "cat": "餐飲消費", "ex": "The cashier will help you with the return process."}, {"w": "fee", "pos": "n.", "zh": "費用；服務費用", "cat": "餐飲消費", "ex": "There is an admission fee for the museum."}, {"w": "receipt", "pos": "n.", "zh": "收據；收到", "cat": "餐飲消費", "ex": "Don't forget to keep the receipt for your purchase."}, {"w": "goods", "pos": "n.", "zh": "商品；貨物", "cat": "餐飲消費", "ex": "The store sells various goods, including clothing."}, {"w": "payment", "pos": "n.", "zh": "支付；付款項", "cat": "財務採購", "ex": "Please make the payment before the due date."}, {"w": "account", "pos": "n.", "zh": "帳戶；客戶", "cat": "財務採購", "ex": "You'll need to bring your passport to open a new account."}, {"w": "admission", "pos": "n.", "zh": "入場費；准許進入", "cat": "餐飲消費", "ex": "Admission is free for children under 12."}, {"w": "beverage", "pos": "n.", "zh": "飲料", "cat": "餐飲消費", "ex": "The office always has free snacks and beverages."}, {"w": "currency", "pos": "n.", "zh": "貨幣", "cat": "財務採購", "ex": "I need to exchange my currency for the local one."}, {"w": "discount", "pos": "n./v.", "zh": "打折；折扣", "cat": "餐飲消費", "ex": "The store is offering a discount on all items this weekend."}, {"w": "refund", "pos": "n./v.", "zh": "退款", "cat": "餐飲消費", "ex": "The item arrived too late. I'd like to get a refund."}, {"w": "bargain", "pos": "n./v.", "zh": "折扣品；交易", "cat": "餐飲消費", "ex": "The client drove a hard bargain with the company."}, {"w": "ingredient", "pos": "n.", "zh": "成分；食材要素", "cat": "餐飲消費", "ex": "Salt is a key ingredient in this recipe."}, {"w": "catering", "pos": "n.", "zh": "外燴；餐飲業", "cat": "餐飲消費", "ex": "The hotel offers catering services for special events."}, {"w": "merchandise", "pos": "n.", "zh": "商品；貨物", "cat": "餐飲消費", "ex": "The store offers a wide range of merchandise for sale."}, {"w": "retail", "pos": "n./v.", "zh": "零售", "cat": "餐飲消費", "ex": "She buys wholesale and sells retail."}, {"w": "outlet", "pos": "n.", "zh": "銷售據點", "cat": "餐飲消費", "ex": "The new retail outlet opened last week."}, {"w": "sample", "pos": "n.", "zh": "樣品；樣本", "cat": "業務行銷", "ex": "The store offers free samples of its new products."}, {"w": "redeem", "pos": "v.", "zh": "兌換；贖回", "cat": "餐飲消費", "ex": "Customers can redeem their points for store merchandise."}, {"w": "affordable", "pos": "adj.", "zh": "負擔得起的", "cat": "餐飲消費", "ex": "The new housing development is an affordable option."}, {"w": "reasonable", "pos": "adj.", "zh": "合理的", "cat": "餐飲消費", "ex": "The rent here is reasonable, and the location is perfect."}, {"w": "economical", "pos": "adj.", "zh": "節約的；經濟實惠的", "cat": "餐飲消費", "ex": "This is an economical choice for budget-conscious users."}, {"w": "purchase", "pos": "v./n.", "zh": "採購；購買", "cat": "財務採購", "ex": "I need to purchase new office furniture."}, {"w": "charge", "pos": "v./n.", "zh": "索價；收費；負責", "cat": "財務採購", "ex": "We charge a cancellation fee if you cancel last minute."}, {"w": "company", "pos": "n.", "zh": "公司；陪伴", "cat": "辦公室行政", "ex": "She works for a tech company in the Bay Area as an engineer."}, {"w": "employee", "pos": "n.", "zh": "員工；受雇者", "cat": "人資招募", "ex": "The employee received a promotion for his hard work."}, {"w": "receptionist", "pos": "n.", "zh": "接待人員", "cat": "辦公室行政", "ex": "The receptionist greeted visitors at the company's main entrance."}, {"w": "department", "pos": "n.", "zh": "部門", "cat": "辦公室行政", "ex": "She works in the marketing department of the company."}, {"w": "client", "pos": "n.", "zh": "客戶；顧客", "cat": "業務行銷", "ex": "The company provides excellent service to its clients."}, {"w": "staff", "pos": "n.", "zh": "全體員工", "cat": "人資招募", "ex": "The staff is working hard to meet the deadline."}, {"w": "colleague", "pos": "n.", "zh": "同事", "cat": "辦公室行政", "ex": "She was recommended for the position by a colleague."}, {"w": "supplier", "pos": "n.", "zh": "供應商", "cat": "財務採購", "ex": "We have a reliable supplier for our raw materials."}, {"w": "task", "pos": "n.", "zh": "任務；工作", "cat": "辦公室行政", "ex": "He has been assigned a challenging task."}, {"w": "label", "pos": "n.", "zh": "標籤；品牌", "cat": "辦公室行政", "ex": "The label on the package indicates the contents."}, {"w": "printer", "pos": "n.", "zh": "印表機", "cat": "辦公室行政", "ex": "The office printer needs more paper and toner."}, {"w": "photocopier", "pos": "n.", "zh": "影印機", "cat": "辦公室行政", "ex": "The photocopier in the office needs more paper."}, {"w": "equipment", "pos": "n.", "zh": "設備；裝備", "cat": "辦公室行政", "ex": "The lab has state-of-the-art equipment."}, {"w": "software", "pos": "n.", "zh": "軟體", "cat": "辦公室行政", "ex": "The company released new accounting software last month."}, {"w": "hardware", "pos": "n.", "zh": "硬體設備；五金製品", "cat": "辦公室行政", "ex": "The company ordered new hardware for its computers."}, {"w": "spreadsheet", "pos": "n.", "zh": "試算表", "cat": "辦公室行政", "ex": "The accountant updated the financial data in the spreadsheet."}, {"w": "manual", "pos": "n./adj.", "zh": "手冊；手動的", "cat": "辦公室行政", "ex": "The employee received a manual with instructions for the task."}, {"w": "form", "pos": "n./v.", "zh": "表格；形成", "cat": "辦公室行政", "ex": "Please attach a recent photo to your application form."}, {"w": "device", "pos": "n.", "zh": "裝置；手段", "cat": "辦公室行政", "ex": "The new app might not be compatible with an old device."}, {"w": "appliance", "pos": "n.", "zh": "家用電器", "cat": "辦公室行政", "ex": "You can use all the kitchen appliances in the office."}, {"w": "briefcase", "pos": "n.", "zh": "公事包", "cat": "辦公室行政", "ex": "He brings a leather briefcase to work every day."}, {"w": "cubicle", "pos": "n.", "zh": "辦公隔間", "cat": "辦公室行政", "ex": "The employee organized files at her office cubicle."}, {"w": "workstation", "pos": "n.", "zh": "工作站", "cat": "辦公室行政", "ex": "The manager organized files at her new workstation."}, {"w": "extension", "pos": "n.", "zh": "分機；展延；擴建", "cat": "辦公室行政", "ex": "The extension number for the reception is 101."}, {"w": "subject", "pos": "n.", "zh": "主題", "cat": "會議專案", "ex": "The professor discussed various subjects in the lecture."}, {"w": "reminder", "pos": "n.", "zh": "提醒；提示", "cat": "辦公室行政", "ex": "This is a friendly reminder that smoking is prohibited."}, {"w": "item", "pos": "n.", "zh": "項目；品項", "cat": "會議專案", "ex": "Let's move on to the last item on the agenda."}, {"w": "attendance", "pos": "n.", "zh": "出席；出席人數", "cat": "會議專案", "ex": "Attendance is required for this evening's meeting."}, {"w": "material", "pos": "n.", "zh": "材料；原料", "cat": "財務採購", "ex": "The table is made of sturdy and durable materials."}, {"w": "author", "pos": "n.", "zh": "作者", "cat": "辦公室行政", "ex": "He is the author of several best-selling novels."}, {"w": "description", "pos": "n.", "zh": "描述", "cat": "業務行銷", "ex": "The catalog gives a full description of each product."}, {"w": "purpose", "pos": "n.", "zh": "目的", "cat": "會議專案", "ex": "The purpose of the meeting is to discuss student progress."}, {"w": "option", "pos": "n.", "zh": "選項；選擇", "cat": "會議專案", "ex": "Students at the school have the option of studying abroad."}, {"w": "opportunity", "pos": "n.", "zh": "機會；良機", "cat": "人資招募", "ex": "Some opportunities only come once in a lifetime."}, {"w": "quantity", "pos": "n.", "zh": "數量", "cat": "財務採購", "ex": "Please specify the quantity of items you need to order."}, {"w": "method", "pos": "n.", "zh": "方法；方式", "cat": "會議專案", "ex": "The teacher explained the scientific method to the students."}, {"w": "data", "pos": "n.", "zh": "數據；資料", "cat": "會議專案", "ex": "We still need to analyze the data."}, {"w": "article", "pos": "n.", "zh": "新聞報導；文章", "cat": "業務行銷", "ex": "The newspaper apologized for the misleading article."}, {"w": "theme", "pos": "n.", "zh": "主題", "cat": "會議專案", "ex": "The theme of the party is Under the Sea."}, {"w": "figure", "pos": "n.", "zh": "數字；圖表；人物", "cat": "財務採購", "ex": "He earns a six-figure salary."}, {"w": "solution", "pos": "n.", "zh": "解決方案", "cat": "會議專案", "ex": "The team worked together to find a solution to the problem."}, {"w": "source", "pos": "n.", "zh": "來源", "cat": "辦公室行政", "ex": "They traced the source of the problem to a faulty wire."}, {"w": "instruction", "pos": "n.", "zh": "指示；教導", "cat": "辦公室行政", "ex": "You'll be fine if you follow your manager's instructions."}, {"w": "announcement", "pos": "n.", "zh": "公告；聲明", "cat": "辦公室行政", "ex": "The manager sends out weekly announcements every Monday."}, {"w": "area", "pos": "n.", "zh": "地區；領域", "cat": "辦公室行政", "ex": "This building is located in a busy commercial area."}, {"w": "amount", "pos": "n.", "zh": "數量；總額", "cat": "財務採購", "ex": "The amount of work I got for the quarter is ridiculous!"}, {"w": "period", "pos": "n.", "zh": "一段時期", "cat": "會議專案", "ex": "The company plans to extend the trial period of the product."}, {"w": "standard", "pos": "n./adj.", "zh": "標準；標準的", "cat": "辦公室行政", "ex": "His work is not up to standard."}]}, {"week": 2, "tier": "第 2 週｜核心動詞與職場形容詞", "title": "Week 2｜辦公常用動作、修飾語與郵件往來（120 字）", "desc": "平日每天 24 字攻克 Part 5 詞性與書信動詞，週末複習盤點並測驗。", "daily_plan": [{"day": "週一 (Mon)", "range": [0, 24], "focus": "職場高頻形容詞（第 1–24 字）"}, {"day": "週二 (Tue)", "range": [24, 48], "focus": "狀態評估與副詞（第 25–48 字）"}, {"day": "週三 (Wed)", "range": [48, 72], "focus": "辦公室日常處理動詞（第 49–72 字）"}, {"day": "週四 (Thu)", "range": [72, 96], "focus": "業務溝通與專案動詞（第 73–96 字）"}, {"day": "週五 (Fri)", "range": [96, 120], "focus": "會議變動與郵件動詞（第 97–120 字）"}, {"day": "週六 (Sat)", "range": [0, 120], "focus": "【假日複習】重聽本週例句並朗讀跟讀"}, {"day": "週日 (Sun)", "range": [0, 120], "focus": "【假日盤點】完成第 2 週總測驗＋累計達 240 字"}], "words": [{"w": "private", "pos": "adj.", "zh": "私人的；私立的", "cat": "辦公室行政", "ex": "They had a private conversation in the office."}, {"w": "personal", "pos": "adj.", "zh": "個人的", "cat": "辦公室行政", "ex": "She packed up her personal belongings and left."}, {"w": "common", "pos": "adj.", "zh": "普遍的；共同的", "cat": "辦公室行政", "ex": "Chen is a fairly common family name in Taiwan."}, {"w": "regular", "pos": "adj.", "zh": "定期的；經常的", "cat": "會議專案", "ex": "They have regular meetings to discuss project updates."}, {"w": "major", "pos": "adj.", "zh": "主要的；重大的", "cat": "財務採購", "ex": "Tokyo and New York are major financial centers."}, {"w": "available", "pos": "adj.", "zh": "有空的；可取得的", "cat": "人資招募", "ex": "Let's schedule an interview. When are you available?"}, {"w": "negative", "pos": "adj.", "zh": "負面的；消極的", "cat": "業務行銷", "ex": "The company received negative feedback from its customers."}, {"w": "temporary", "pos": "adj.", "zh": "暫時的；臨時的", "cat": "人資招募", "ex": "I am currently working in a temporary position."}, {"w": "primary", "pos": "adj.", "zh": "主要的；最初的", "cat": "辦公室行政", "ex": "English is the primary language in many countries."}, {"w": "typical", "pos": "adj.", "zh": "典型的", "cat": "辦公室行政", "ex": "Typical symptoms include headaches and dizziness."}, {"w": "limited", "pos": "adj.", "zh": "有限的；限定的", "cat": "財務採購", "ex": "The company has limited resources to invest in new projects."}, {"w": "annual", "pos": "adj.", "zh": "一年一次的；每年的", "cat": "財務採購", "ex": "Our company is having the annual end-of-year party today."}, {"w": "frequent", "pos": "adj.", "zh": "頻繁的", "cat": "交通通勤", "ex": "He travels to New York on frequent business trips."}, {"w": "various", "pos": "adj.", "zh": "各式各樣的", "cat": "餐飲消費", "ex": "The hat is available in various colors."}, {"w": "suitable", "pos": "adj.", "zh": "合適的", "cat": "人資招募", "ex": "This position is suitable for experienced candidates."}, {"w": "practical", "pos": "adj.", "zh": "實際的；實用的", "cat": "人資招募", "ex": "Practical experience is important for learning a new skill."}, {"w": "due", "pos": "adj.", "zh": "到期的；應支付的", "cat": "財務採購", "ex": "The payment is due tomorrow."}, {"w": "legal", "pos": "adj.", "zh": "合法的；法律的", "cat": "辦公室行政", "ex": "You should seek legal advice before signing the contract."}, {"w": "traditional", "pos": "adj.", "zh": "傳統的", "cat": "旅遊住宿", "ex": "The dancers were wearing traditional costumes."}, {"w": "entire", "pos": "adj.", "zh": "全部的；整個的", "cat": "辦公室行政", "ex": "He read the entire report in just one day."}, {"w": "stable", "pos": "adj.", "zh": "穩定的；穩固的", "cat": "財務採購", "ex": "She has a stable job with a steady income."}, {"w": "optimistic", "pos": "adj.", "zh": "樂觀的", "cat": "會議專案", "ex": "Despite the challenges, she remains optimistic about the future."}, {"w": "capable", "pos": "adj.", "zh": "有能力的；能幹的", "cat": "人資招募", "ex": "He is a capable leader who can handle challenges well."}, {"w": "unlikely", "pos": "adj.", "zh": "不太可能的", "cat": "會議專案", "ex": "The team is most unlikely to miss the deadline."}, {"w": "detailed", "pos": "adj.", "zh": "詳細的", "cat": "旅遊住宿", "ex": "Detailed instructions will be provided upon arrival."}, {"w": "obvious", "pos": "adj.", "zh": "明顯的；顯然的", "cat": "會議專案", "ex": "It's obvious that she's not happy with the decision."}, {"w": "aware", "pos": "adj.", "zh": "察覺的；知道的", "cat": "辦公室行政", "ex": "I am aware of the schedule change in the office."}, {"w": "minimum", "pos": "n./adj.", "zh": "最小值；最低限度的", "cat": "財務採購", "ex": "I must get a minimum of 40 questions right to pass."}, {"w": "budget", "pos": "n./adj.", "zh": "預算；低廉的", "cat": "財務採購", "ex": "The department gets a small amount of the annual budget."}, {"w": "local", "pos": "adj./n.", "zh": "當地的；當地人", "cat": "旅遊住宿", "ex": "My article was published in the local newspaper."}, {"w": "original", "pos": "adj./n.", "zh": "最初的；原稿", "cat": "會議專案", "ex": "The original plan for the project has been modified."}, {"w": "spare", "pos": "adj./n.", "zh": "多餘的；備用品", "cat": "辦公室行政", "ex": "I have a spare pen you can borrow if you need it."}, {"w": "present", "pos": "adj./v.", "zh": "現在的；授予提交", "cat": "會議專案", "ex": "This is the present situation we're facing."}, {"w": "secure", "pos": "adj./v.", "zh": "安全的；確保", "cat": "辦公室行政", "ex": "Please make sure to keep your personal information secure."}, {"w": "initial", "pos": "adj.", "zh": "最初的；初步的", "cat": "會議專案", "ex": "The project is still in its initial stages of development."}, {"w": "immediately", "pos": "adv.", "zh": "立刻", "cat": "辦公室行政", "ex": "The new rules will be implemented immediately."}, {"w": "nearly", "pos": "adv.", "zh": "幾乎；差不多", "cat": "會議專案", "ex": "We are nearly finished with the project."}, {"w": "particularly", "pos": "adv.", "zh": "尤其；特別", "cat": "業務行銷", "ex": "She is particularly interested in international trade."}, {"w": "approximately", "pos": "adv.", "zh": "大約；大概", "cat": "交通通勤", "ex": "The journey will take approximately three hours by train."}, {"w": "regarding", "pos": "prep.", "zh": "關於", "cat": "辦公室行政", "ex": "I'll discuss with my manager regarding this problem."}, {"w": "condition", "pos": "n.", "zh": "狀態；條件", "cat": "辦公室行政", "ex": "The equipment, although old, is in very good condition."}, {"w": "site", "pos": "n.", "zh": "地點；場所", "cat": "辦公室行政", "ex": "The construction site is located downtown."}, {"w": "region", "pos": "n.", "zh": "區域；地區", "cat": "業務行銷", "ex": "The company operates in several regions around the world."}, {"w": "district", "pos": "n.", "zh": "區域", "cat": "辦公室行政", "ex": "Our office is located in the downtown district."}, {"w": "audience", "pos": "n.", "zh": "聽眾；觀眾", "cat": "會議專案", "ex": "Please rewrite the speech for the younger audience."}, {"w": "expert", "pos": "n.", "zh": "專家", "cat": "人資招募", "ex": "He is an expert in his field and is highly respected."}, {"w": "selection", "pos": "n.", "zh": "選擇；挑選", "cat": "人資招募", "ex": "The selection process for the job will begin next week."}, {"w": "situation", "pos": "n.", "zh": "狀況；處境", "cat": "會議專案", "ex": "The situation required immediate attention from management."}, {"w": "save", "pos": "v.", "zh": "儲存；省下；挽救", "cat": "辦公室行政", "ex": "Please remember to save the file before closing."}, {"w": "invite", "pos": "v.", "zh": "邀請", "cat": "會議專案", "ex": "Let's invite the clients over for dinner."}, {"w": "download", "pos": "v.", "zh": "下載", "cat": "辦公室行政", "ex": "Please download the latest version of the software."}, {"w": "attend", "pos": "v.", "zh": "參加；出席", "cat": "會議專案", "ex": "He did not attend the meeting yesterday due to a headache."}, {"w": "cancel", "pos": "v.", "zh": "取消", "cat": "旅遊住宿", "ex": "Your reservation was canceled due to late payments."}, {"w": "remind", "pos": "v.", "zh": "提醒", "cat": "辦公室行政", "ex": "Don't forget to remind me about the meeting tomorrow."}, {"w": "compare", "pos": "v.", "zh": "比較；對照", "cat": "財務採購", "ex": "We should compare the quotes before making the decision."}, {"w": "deliver", "pos": "v.", "zh": "遞送；發表演說", "cat": "交通通勤", "ex": "The courier will deliver the package tomorrow."}, {"w": "apologize", "pos": "v.", "zh": "道歉", "cat": "辦公室行政", "ex": "I apologize for the late response."}, {"w": "remove", "pos": "v.", "zh": "去除；免職", "cat": "辦公室行政", "ex": "Please remove your belongings from the meeting room."}, {"w": "organize", "pos": "v.", "zh": "安排；籌辦", "cat": "會議專案", "ex": "Let's organize a meeting to discuss the project details."}, {"w": "create", "pos": "v.", "zh": "創造；創立", "cat": "業務行銷", "ex": "The team used new software to create a presentation."}, {"w": "recognize", "pos": "v.", "zh": "認出；表揚", "cat": "人資招募", "ex": "The company recognized her for outstanding performance."}, {"w": "respond", "pos": "v.", "zh": "回答；回應", "cat": "辦公室行政", "ex": "I will respond to your email as soon as possible."}, {"w": "mention", "pos": "v.", "zh": "提及", "cat": "會議專案", "ex": "I'll mention your ideas to the manager."}, {"w": "calculate", "pos": "v.", "zh": "計算", "cat": "財務採購", "ex": "I need to calculate the total travel expenses."}, {"w": "install", "pos": "v.", "zh": "安裝", "cat": "辦公室行政", "ex": "We need to install new software on all the computers."}, {"w": "contain", "pos": "v.", "zh": "包含", "cat": "辦公室行政", "ex": "The package contains all the necessary manuals."}, {"w": "match", "pos": "v.", "zh": "相符；相配", "cat": "財務採購", "ex": "The invoice amount must match the purchase order."}, {"w": "afford", "pos": "v.", "zh": "負擔得起", "cat": "財務採購", "ex": "We cannot afford additional delays on this project."}, {"w": "assist", "pos": "v.", "zh": "協助", "cat": "辦公室行政", "ex": "Please reach out if there's anything we can assist you with."}, {"w": "attract", "pos": "v.", "zh": "吸引", "cat": "業務行銷", "ex": "The promotional campaign will attract new customers."}, {"w": "develop", "pos": "v.", "zh": "發展；開發", "cat": "會議專案", "ex": "The company is planning to develop new products next year."}, {"w": "confirm", "pos": "v.", "zh": "確認", "cat": "旅遊住宿", "ex": "Please confirm your hotel reservation on the form."}, {"w": "apply", "pos": "v.", "zh": "申請；適用", "cat": "人資招募", "ex": "He applied for the manager position."}, {"w": "reduce", "pos": "v.", "zh": "減少；降低", "cat": "財務採購", "ex": "We need to reduce our operating expenses."}, {"w": "reject", "pos": "v.", "zh": "拒絕；不錄用", "cat": "人資招募", "ex": "They rejected his job application due to lack of experience."}, {"w": "upload", "pos": "v.", "zh": "上傳", "cat": "辦公室行政", "ex": "The marketing team will upload the presentation tomorrow."}, {"w": "remain", "pos": "v.", "zh": "保持；仍然是", "cat": "辦公室行政", "ex": "The office will remain closed during the holiday."}, {"w": "hire", "pos": "v.", "zh": "雇用；租用", "cat": "人資招募", "ex": "Let's hire an experienced accountant this year."}, {"w": "expect", "pos": "v.", "zh": "預料；期望", "cat": "業務行銷", "ex": "We expect sales to increase in the next quarter."}, {"w": "advertise", "pos": "v.", "zh": "打廣告；宣傳", "cat": "業務行銷", "ex": "They plan to advertise their new product online."}, {"w": "arrange", "pos": "v.", "zh": "安排；排列", "cat": "人資招募", "ex": "We will arrange an interview with you within two days."}, {"w": "represent", "pos": "v.", "zh": "代表", "cat": "業務行銷", "ex": "The manager will represent the company at the conference."}, {"w": "intend", "pos": "v.", "zh": "打算；計劃", "cat": "會議專案", "ex": "They intend to expand their business operations overseas."}, {"w": "recommend", "pos": "v.", "zh": "推薦；介紹", "cat": "餐飲消費", "ex": "I highly recommend this restaurant for business lunches."}, {"w": "participate", "pos": "v.", "zh": "參加；參與", "cat": "會議專案", "ex": "We encourage everyone to participate in the workshop."}, {"w": "require", "pos": "v.", "zh": "要求；需要", "cat": "人資招募", "ex": "The position requires strong communication skills."}, {"w": "subscribe", "pos": "v.", "zh": "訂閱", "cat": "業務行銷", "ex": "Please subscribe to our newsletter for updates."}, {"w": "replace", "pos": "v.", "zh": "取代；代替", "cat": "辦公室行政", "ex": "It's time to replace the old office printer."}, {"w": "perform", "pos": "v.", "zh": "進行；表演", "cat": "人資招募", "ex": "We ask interviewees to perform a few tasks on the computer."}, {"w": "introduce", "pos": "v.", "zh": "引進；介紹", "cat": "業務行銷", "ex": "New measures were introduced to improve efficiency."}, {"w": "reach", "pos": "v.", "zh": "聯絡到；到達", "cat": "辦公室行政", "ex": "You can reach me at this extension if you have questions."}, {"w": "consider", "pos": "v.", "zh": "考慮；認為", "cat": "會議專案", "ex": "We need to consider all the factors before making a decision."}, {"w": "retire", "pos": "v.", "zh": "退休", "cat": "人資招募", "ex": "After working for 40 years, he decided to retire."}, {"w": "attach", "pos": "v.", "zh": "附上；連接", "cat": "辦公室行政", "ex": "Don't forget to attach your resume to the email."}, {"w": "interrupt", "pos": "v.", "zh": "打斷；中斷", "cat": "會議專案", "ex": "Please do not interrupt the speaker during the presentation."}, {"w": "seek", "pos": "v.", "zh": "尋求", "cat": "業務行銷", "ex": "We seek to improve the quality of our customer service."}, {"w": "disturb", "pos": "v.", "zh": "打斷；擾亂", "cat": "辦公室行政", "ex": "Please do not disturb me while I'm in a meeting."}, {"w": "propose", "pos": "v.", "zh": "提議", "cat": "會議專案", "ex": "I propose that we hold a team meeting next Monday."}, {"w": "identify", "pos": "v.", "zh": "確認；辨識", "cat": "會議專案", "ex": "It can be difficult to identify the exact cause of the delay."}, {"w": "postpone", "pos": "v.", "zh": "延後；延期", "cat": "會議專案", "ex": "The meeting has been postponed to next week."}, {"w": "reschedule", "pos": "v.", "zh": "改期", "cat": "會議專案", "ex": "We had to reschedule the appointment due to a conflict."}, {"w": "forward", "pos": "v.", "zh": "轉寄", "cat": "辦公室行政", "ex": "I'll forward all your mail to your new address."}, {"w": "update", "pos": "v./n.", "zh": "更新；最新資訊", "cat": "辦公室行政", "ex": "Please update your contact information in the system."}, {"w": "contact", "pos": "v./n.", "zh": "聯絡；人脈", "cat": "辦公室行政", "ex": "Please feel free to contact us if you have any questions."}, {"w": "repair", "pos": "v./n.", "zh": "修理；修復", "cat": "辦公室行政", "ex": "The technician will repair the faulty printer."}, {"w": "support", "pos": "v./n.", "zh": "支持；資助", "cat": "會議專案", "ex": "The majority of the staff support the new policy."}, {"w": "permit", "pos": "v./n.", "zh": "允許；許可證", "cat": "辦公室行政", "ex": "Smoking is not permitted in this building."}, {"w": "benefit", "pos": "v./n.", "zh": "對…有益；利益", "cat": "人資招募", "ex": "Employees benefit from the comprehensive training program."}, {"w": "supply", "pos": "v./n.", "zh": "供應；供給量", "cat": "財務採購", "ex": "They supply us with the latest office equipment."}, {"w": "cause", "pos": "v./n.", "zh": "導致；起因", "cat": "會議專案", "ex": "Heavy rain caused delays in the shipment."}, {"w": "praise", "pos": "v./n.", "zh": "讚揚；讚美", "cat": "人資招募", "ex": "The manager praised the staff for their hard work."}, {"w": "ban", "pos": "v./n.", "zh": "禁止；禁令", "cat": "辦公室行政", "ex": "Parking is banned in front of the main entrance."}, {"w": "damage", "pos": "v./n.", "zh": "損害；損失", "cat": "交通通勤", "ex": "The storm damaged several vehicles in the parking lot."}, {"w": "launch", "pos": "v./n.", "zh": "推出；發表會", "cat": "業務行銷", "ex": "We're going to launch a new product next month."}, {"w": "advance", "pos": "v./n./adj.", "zh": "進步；預先的", "cat": "旅遊住宿", "ex": "Thank you in advance for confirming your reservation."}, {"w": "select", "pos": "v./adj.", "zh": "挑選；精選的", "cat": "餐飲消費", "ex": "Please select the items you want to purchase."}, {"w": "separate", "pos": "v./adj.", "zh": "使分開；分開的", "cat": "財務採購", "ex": "Please keep personal and business receipts separate."}, {"w": "scan", "pos": "v.", "zh": "掃描；快速瀏覽", "cat": "辦公室行政", "ex": "First, scan the signed contract into the computer."}, {"w": "enroll", "pos": "v.", "zh": "註冊；報名", "cat": "人資招募", "ex": "Employees need to enroll in the course before Friday."}, {"w": "hesitate", "pos": "v.", "zh": "猶豫", "cat": "辦公室行政", "ex": "Don't hesitate to ask if you have any questions."}]}, {"week": 3, "tier": "第 3 週｜商業營運、財務合約與人資詞彙", "title": "Week 3｜財務採購、人資招募、會議專案與業務行銷（120 字）", "desc": "平日每天 24 字攻克商業閱讀與雙人/三人對話高頻名詞，週末全面盤點。", "daily_plan": [{"day": "週一 (Mon)", "range": [0, 24], "focus": "財務會計與預算採購（第 1–24 字）"}, {"day": "週二 (Tue)", "range": [24, 48], "focus": "人資招募與職場制度（第 25–48 字）"}, {"day": "週三 (Wed)", "range": [48, 72], "focus": "會議議程與專案管理（第 49–72 字）"}, {"day": "週四 (Thu)", "range": [72, 96], "focus": "業務行銷與市場競爭（第 73–96 字）"}, {"day": "週五 (Fri)", "range": [96, 120], "focus": "合約條款與物流倉儲（第 97–120 字）"}, {"day": "週六 (Sat)", "range": [0, 120], "focus": "【假日複習】依場景主題篩選弱項單字跟讀"}, {"day": "週日 (Sun)", "range": [0, 120], "focus": "【假日盤點】完成第 3 週總測驗＋累計達 360 字"}], "words": [{"w": "income", "pos": "n.", "zh": "收入", "cat": "財務採購", "ex": "He earns a high income from his consulting business."}, {"w": "sum", "pos": "n.", "zh": "金額；總數", "cat": "財務採購", "ex": "Huge sums of money were invested in new equipment."}, {"w": "wage", "pos": "n.", "zh": "工資；薪水", "cat": "財務採購", "ex": "The company pays competitive hourly wages."}, {"w": "balance", "pos": "n.", "zh": "餘額；平衡", "cat": "財務採購", "ex": "You can check the balance of your account from the app."}, {"w": "accountant", "pos": "n.", "zh": "會計師", "cat": "財務採購", "ex": "My sister is an accountant at a multinational company."}, {"w": "accounting", "pos": "n.", "zh": "會計", "cat": "財務採購", "ex": "There is a position open in the accounting department."}, {"w": "expense", "pos": "n.", "zh": "開銷；費用", "cat": "財務採購", "ex": "Business travel can be quite an expense."}, {"w": "investment", "pos": "n.", "zh": "投資", "cat": "財務採購", "ex": "He made a wise investment that yielded high returns."}, {"w": "tax", "pos": "n./v.", "zh": "稅；課稅", "cat": "財務採購", "ex": "Sales tax is included in the final price."}, {"w": "loan", "pos": "n./v.", "zh": "貸款；借出", "cat": "財務採購", "ex": "She applied for a business loan at the local bank."}, {"w": "interest", "pos": "n.", "zh": "利息；興趣", "cat": "財務採購", "ex": "The bank offers competitive interest rates."}, {"w": "pension", "pos": "n.", "zh": "退休金", "cat": "財務採購", "ex": "After retiring, she receives a monthly pension."}, {"w": "compensation", "pos": "n.", "zh": "薪資報酬；補償", "cat": "財務採購", "ex": "This company offers a competitive compensation package."}, {"w": "mortgage", "pos": "n.", "zh": "房貸", "cat": "財務採購", "ex": "The mortgage is payable in monthly installments."}, {"w": "installment", "pos": "n.", "zh": "分期付款", "cat": "財務採購", "ex": "Can I pay for the equipment in monthly installments?"}, {"w": "withdrawal", "pos": "n.", "zh": "提款；收回", "cat": "財務採購", "ex": "Are you making a deposit or withdrawal today?"}, {"w": "invoice", "pos": "n.", "zh": "付款清單；發票", "cat": "財務採購", "ex": "We will send you an invoice for the consulting fees."}, {"w": "statement", "pos": "n.", "zh": "對帳單；聲明", "cat": "財務採購", "ex": "Please review your bank statement for any discrepancies."}, {"w": "quarter", "pos": "n.", "zh": "季度", "cat": "財務採購", "ex": "The financial report shows an increase in sales this quarter."}, {"w": "profit", "pos": "n./v.", "zh": "利潤；獲利", "cat": "財務採購", "ex": "The company reported a significant increase in profits."}, {"w": "deposit", "pos": "n./v.", "zh": "訂金；押金", "cat": "財務採購", "ex": "He put a deposit on the new office space."}, {"w": "rate", "pos": "n./v.", "zh": "費率；費用；評價", "cat": "財務採購", "ex": "What's the standard rate for this type of service?"}, {"w": "credit", "pos": "n./v.", "zh": "信用；歸功於", "cat": "財務採購", "ex": "He has a good credit score and can get a loan easily."}, {"w": "economy", "pos": "n.", "zh": "經濟；節省", "cat": "財務採購", "ex": "The country's economy has been growing steadily."}, {"w": "career", "pos": "n.", "zh": "職業生涯", "cat": "人資招募", "ex": "She has had a successful career in the tech industry."}, {"w": "resume", "pos": "n.", "zh": "履歷", "cat": "人資招募", "ex": "Your resume should highlight your skills and achievements."}, {"w": "candidate", "pos": "n.", "zh": "求職者；候選人", "cat": "人資招募", "ex": "There were two candidates for the final interview."}, {"w": "applicant", "pos": "n.", "zh": "申請人", "cat": "人資招募", "ex": "All applicants will receive a confirmation email."}, {"w": "application", "pos": "n.", "zh": "申請；應用軟體", "cat": "人資招募", "ex": "The deadline for the job application is this Friday."}, {"w": "interview", "pos": "v./n.", "zh": "面試；採訪", "cat": "人資招募", "ex": "Candidates were invited for an interview next week."}, {"w": "promotion", "pos": "n.", "zh": "升遷；促銷", "cat": "人資招募", "ex": "The manager received a promotion to regional director."}, {"w": "employment", "pos": "n.", "zh": "就業；受雇", "cat": "人資招募", "ex": "She found full-time employment at a local firm."}, {"w": "unemployment", "pos": "n.", "zh": "失業狀態；失業人數", "cat": "人資招募", "ex": "The economic downturn led to a higher unemployment rate."}, {"w": "orientation", "pos": "n.", "zh": "新人訓練；方向", "cat": "人資招募", "ex": "New employees must attend orientation on Monday morning."}, {"w": "reference", "pos": "n.", "zh": "介紹信；提及", "cat": "人資招募", "ex": "My previous manager wrote me a glowing reference."}, {"w": "layoff", "pos": "n.", "zh": "裁員", "cat": "人資招募", "ex": "Some workers were re-employed after the layoff."}, {"w": "personnel", "pos": "n.", "zh": "全體職員；人事部門", "cat": "人資招募", "ex": "All personnel are required to wear security badges."}, {"w": "supervisor", "pos": "n.", "zh": "上司；監督者", "cat": "人資招募", "ex": "I'm meeting with my supervisor tomorrow morning."}, {"w": "superior", "pos": "n.", "zh": "上司", "cat": "人資招募", "ex": "She is my superior at work and gives me helpful guidance."}, {"w": "position", "pos": "n.", "zh": "職位；工作", "cat": "人資招募", "ex": "There is a position open in the marketing department."}, {"w": "shift", "pos": "n./v.", "zh": "輪班；轉移", "cat": "人資招募", "ex": "She will switch to the morning shift starting next week."}, {"w": "workload", "pos": "n.", "zh": "工作量", "cat": "人資招募", "ex": "The manager distributed the workload among team members."}, {"w": "headcount", "pos": "n.", "zh": "人數；編制員額", "cat": "人資招募", "ex": "The company maintained its headcount despite budget cuts."}, {"w": "freelancer", "pos": "n.", "zh": "自由工作者", "cat": "人資招募", "ex": "The freelancer submitted her invoice to the company."}, {"w": "technician", "pos": "n.", "zh": "技術人員；技師", "cat": "人資招募", "ex": "The technician repaired the faulty equipment."}, {"w": "instructor", "pos": "n.", "zh": "教練；大學講師", "cat": "人資招募", "ex": "The instructor taught the staff how to use the new system."}, {"w": "welfare", "pos": "n.", "zh": "社會福利", "cat": "人資招募", "ex": "The company has an excellent employee welfare program."}, {"w": "labor", "pos": "n.", "zh": "勞工；勞動", "cat": "人資招募", "ex": "The factory is facing a shortage of skilled labor."}, {"w": "conference", "pos": "n.", "zh": "研討會；大會", "cat": "會議專案", "ex": "We attended the annual conference in Taipei."}, {"w": "seminar", "pos": "n.", "zh": "研討會", "cat": "會議專案", "ex": "I attended a seminar on digital marketing strategies."}, {"w": "workshop", "pos": "n.", "zh": "工作坊；研討會", "cat": "會議專案", "ex": "The organization runs a time-management workshop."}, {"w": "webinar", "pos": "n.", "zh": "線上研討會", "cat": "會議專案", "ex": "The team hosted a webinar about new product features."}, {"w": "agenda", "pos": "n.", "zh": "議程；待討論事項", "cat": "會議專案", "ex": "The agenda for the meeting includes three main topics."}, {"w": "summary", "pos": "n.", "zh": "摘要", "cat": "會議專案", "ex": "Please provide a short summary of today's meeting."}, {"w": "deadline", "pos": "n.", "zh": "截止日", "cat": "會議專案", "ex": "Management has agreed to extend the project deadline."}, {"w": "assignment", "pos": "n.", "zh": "任務；工作", "cat": "會議專案", "ex": "My boss gave me an urgent assignment today."}, {"w": "conclusion", "pos": "n.", "zh": "結論", "cat": "會議專案", "ex": "In conclusion, the project was a great success."}, {"w": "proposal", "pos": "n.", "zh": "提案", "cat": "會議專案", "ex": "Did the committee approve your budget proposal?"}, {"w": "committee", "pos": "n.", "zh": "委員會", "cat": "會議專案", "ex": "The committee met to discuss the proposed policy changes."}, {"w": "presentation", "pos": "n.", "zh": "口頭報告", "cat": "會議專案", "ex": "He gave an impressive presentation on sales growth."}, {"w": "priority", "pos": "n.", "zh": "優先事項", "cat": "會議專案", "ex": "Our main priority is to improve customer satisfaction."}, {"w": "objective", "pos": "n.", "zh": "目標", "cat": "會議專案", "ex": "The objective of this meeting is to finalize the schedule."}, {"w": "phase", "pos": "n.", "zh": "階段", "cat": "會議專案", "ex": "We are in the final phase of the construction project."}, {"w": "timeline", "pos": "n.", "zh": "時程表；時間軸", "cat": "會議專案", "ex": "The project manager adjusted the completion timeline."}, {"w": "milestone", "pos": "n.", "zh": "里程碑", "cat": "會議專案", "ex": "The product launch represents a major milestone for us."}, {"w": "session", "pos": "n.", "zh": "活動期間；授課期間", "cat": "會議專案", "ex": "The afternoon session will begin at 2 P.M."}, {"w": "overview", "pos": "n.", "zh": "概述", "cat": "會議專案", "ex": "The director gave an overview of the quarterly results."}, {"w": "memo", "pos": "n.", "zh": "備忘錄；便條", "cat": "辦公室行政", "ex": "The manager sent a memo regarding the office renovation."}, {"w": "feedback", "pos": "n.", "zh": "意見回饋", "cat": "會議專案", "ex": "Customer feedback is used to improve our services."}, {"w": "outcome", "pos": "n.", "zh": "結果；效果", "cat": "會議專案", "ex": "The outcome of the negotiation was positive for both sides."}, {"w": "decision", "pos": "n.", "zh": "決定", "cat": "會議專案", "ex": "The decision to expand the office was strategic."}, {"w": "progress", "pos": "n./v.", "zh": "進展；進步", "cat": "會議專案", "ex": "Our team has made significant progress on the project."}, {"w": "competitor", "pos": "n.", "zh": "競爭者；對手", "cat": "業務行銷", "ex": "They lost a major client to a local competitor."}, {"w": "trend", "pos": "n.", "zh": "趨勢；傾向", "cat": "業務行銷", "ex": "There's been an upward trend in online sales."}, {"w": "consumer", "pos": "n.", "zh": "消費者", "cat": "業務行銷", "ex": "Understanding consumers helps us design better products."}, {"w": "publicity", "pos": "n.", "zh": "宣傳；關注", "cat": "業務行銷", "ex": "The new product received widespread media publicity."}, {"w": "campaign", "pos": "n.", "zh": "宣傳活動；造勢活動", "cat": "業務行銷", "ex": "The marketing campaign boosted sales by 15 percent."}, {"w": "reputation", "pos": "n.", "zh": "名譽；名聲", "cat": "業務行銷", "ex": "The company's reputation for reliability is well-known."}, {"w": "advantage", "pos": "n.", "zh": "優勢；好處", "cat": "業務行銷", "ex": "Our fast delivery service gives us a clear advantage."}, {"w": "complaint", "pos": "n.", "zh": "客訴；投訴", "cat": "業務行銷", "ex": "The customer filed a complaint about the delayed delivery."}, {"w": "growth", "pos": "n.", "zh": "成長；增長", "cat": "業務行銷", "ex": "The company has experienced steady growth in revenue."}, {"w": "expansion", "pos": "n.", "zh": "擴展", "cat": "業務行銷", "ex": "The company plans for expansion into Asian markets."}, {"w": "strategy", "pos": "n.", "zh": "策略；戰略", "cat": "業務行銷", "ex": "Our team developed a new strategy to attract clients."}, {"w": "survey", "pos": "n./v.", "zh": "調查", "cat": "業務行銷", "ex": "We are conducting a survey to gather customer feedback."}, {"w": "target", "pos": "n./v.", "zh": "目標；鎖定對象", "cat": "業務行銷", "ex": "We exceeded our monthly sales target."}, {"w": "demand", "pos": "n./v.", "zh": "需求；要求", "cat": "業務行銷", "ex": "There is high demand for eco-friendly packaging."}, {"w": "display", "pos": "n./v.", "zh": "展示；陳列", "cat": "業務行銷", "ex": "The new laptops are on display in the main showroom."}, {"w": "sponsor", "pos": "v./n.", "zh": "贊助；資助", "cat": "業務行銷", "ex": "Several tech firms will sponsor the upcoming conference."}, {"w": "exhibit", "pos": "v./n.", "zh": "展示；展覽會", "cat": "業務行銷", "ex": "The trade show allows companies to exhibit new products."}, {"w": "broadcast", "pos": "n./v.", "zh": "廣播；廣播節目", "cat": "業務行銷", "ex": "The announcement was broadcast on the local radio."}, {"w": "subscription", "pos": "n.", "zh": "訂閱", "cat": "業務行銷", "ex": "She renewed her annual magazine subscription."}, {"w": "agency", "pos": "n.", "zh": "代理機構", "cat": "業務行銷", "ex": "We hired an advertising agency to promote the brand."}, {"w": "brand", "pos": "n.", "zh": "品牌", "cat": "業務行銷", "ex": "The advertisement effectively promoted the new brand."}, {"w": "industry", "pos": "n.", "zh": "產業；工業", "cat": "業務行銷", "ex": "The logistics industry plays a crucial role in global trade."}, {"w": "corporation", "pos": "n.", "zh": "大公司；集團公司", "cat": "業務行銷", "ex": "The corporation's headquarters is located in Tokyo."}, {"w": "headquarters", "pos": "n.", "zh": "總部", "cat": "業務行銷", "ex": "All regional managers will meet at the headquarters."}, {"w": "contract", "pos": "n./v.", "zh": "合約；訂合約", "cat": "財務採購", "ex": "We signed a two-year contract with the supplier."}, {"w": "term", "pos": "n.", "zh": "條款；期；術語", "cat": "財務採購", "ex": "The contract contains specific terms and conditions."}, {"w": "clause", "pos": "n.", "zh": "條款；子句", "cat": "財務採購", "ex": "Please review the payment clause before signing."}, {"w": "policy", "pos": "n.", "zh": "政策；保險單", "cat": "辦公室行政", "ex": "Please read the company's updated travel policy."}, {"w": "certificate", "pos": "n.", "zh": "證書；證明", "cat": "人資招募", "ex": "She received a certificate for completing the training."}, {"w": "certification", "pos": "n.", "zh": "認證；證書", "cat": "人資招募", "ex": "The company requires safety certification for all engineers."}, {"w": "warranty", "pos": "n.", "zh": "保固", "cat": "財務採購", "ex": "The printer comes with a two-year warranty."}, {"w": "guarantee", "pos": "v./n.", "zh": "保證；保固", "cat": "財務採購", "ex": "We guarantee on-time delivery for all orders."}, {"w": "lease", "pos": "v./n.", "zh": "租用；租約", "cat": "旅遊住宿", "ex": "The company decided to lease a larger office space."}, {"w": "shipment", "pos": "n.", "zh": "運送的貨物；運輸", "cat": "交通通勤", "ex": "The shipment of office supplies arrived this morning."}, {"w": "warehouse", "pos": "n.", "zh": "倉庫", "cat": "交通通勤", "ex": "The company stores its inventory in a central warehouse."}, {"w": "inventory", "pos": "n.", "zh": "存貨；盤點", "cat": "財務採購", "ex": "The warehouse manager conducted a monthly inventory check."}, {"w": "stock", "pos": "n.", "zh": "存貨；股票", "cat": "財務採購", "ex": "The store currently has the item in stock."}, {"w": "courier", "pos": "n.", "zh": "快遞員", "cat": "交通通勤", "ex": "You can use an express courier to send the contract."}, {"w": "component", "pos": "n.", "zh": "零件；組成部分", "cat": "辦公室行政", "ex": "The technician replaced a faulty component in the machine."}, {"w": "defect", "pos": "n.", "zh": "缺陷；瑕疵", "cat": "財務採購", "ex": "The product had a minor defect and was replaced free of charge."}, {"w": "maintenance", "pos": "n.", "zh": "維護；保養", "cat": "辦公室行政", "ex": "Regular maintenance keeps the equipment running smoothly."}, {"w": "renovation", "pos": "n.", "zh": "裝修；翻新", "cat": "辦公室行政", "ex": "The lobby renovation is scheduled to finish next Friday."}, {"w": "construction", "pos": "n.", "zh": "建造；建設", "cat": "辦公室行政", "ex": "The construction of the new terminal will start next month."}, {"w": "procedure", "pos": "n.", "zh": "程序", "cat": "辦公室行政", "ex": "Please follow the reimbursement procedure in the manual."}, {"w": "guideline", "pos": "n.", "zh": "準則；指南", "cat": "辦公室行政", "ex": "All staff must follow the company's safety guidelines."}, {"w": "registration", "pos": "n.", "zh": "登記；報到；註冊", "cat": "會議專案", "ex": "Online registration for the seminar closes tomorrow."}, {"w": "identification", "pos": "n.", "zh": "身分證明；識別", "cat": "機場航空", "ex": "Please show valid photo identification at the check-in desk."}, {"w": "permission", "pos": "n.", "zh": "允許；同意", "cat": "辦公室行政", "ex": "You must get written permission to access the restricted area."}]}, {"week": 4, "tier": "第 4 週｜600 分高分衝刺與總驗收", "title": "Week 4｜字尾形容詞、商務管理動詞與閱讀衝刺（120 字）", "desc": "最後一週收齊 Part 5 高頻字尾形容詞與商務管理動詞，週末完成 480 字總盤點！", "daily_plan": [{"day": "週一 (Mon)", "range": [0, 24], "focus": "Part 5 必考字尾形容詞 I（第 1–24 字）"}, {"day": "週二 (Tue)", "range": [24, 48], "focus": "Part 5 必考字尾形容詞 II（第 25–48 字）"}, {"day": "週三 (Wed)", "range": [48, 72], "focus": "商務協商與執行動詞 I（第 49–72 字）"}, {"day": "週四 (Thu)", "range": [72, 96], "focus": "商務協商與執行動詞 II（第 73–96 字）"}, {"day": "週五 (Fri)", "range": [96, 120], "focus": "高頻閱讀綜合字彙（第 97–120 字）"}, {"day": "週六 (Sat)", "range": [0, 120], "focus": "【假日總複習】全 4 週未打勾單字清零"}, {"day": "週日 (Sun)", "range": [0, 120], "focus": "【最終總盤點】全字庫 20 題大測驗＋登記模考目標 600 分"}], "words": [{"w": "punctual", "pos": "adj.", "zh": "準時的", "cat": "人資招募", "ex": "The manager praised John for being consistently punctual."}, {"w": "current", "pos": "adj.", "zh": "當前的；現有的", "cat": "辦公室行政", "ex": "What is your current mailing address?"}, {"w": "specific", "pos": "adj.", "zh": "明確的；特定的", "cat": "會議專案", "ex": "The instructions we received were very specific."}, {"w": "incredible", "pos": "adj.", "zh": "極好的；難以置信的", "cat": "業務行銷", "ex": "The team achieved an incredible increase in sales."}, {"w": "flexible", "pos": "adj.", "zh": "有彈性的；可變通的", "cat": "人資招募", "ex": "Our company offers flexible working hours."}, {"w": "unique", "pos": "adj.", "zh": "獨特的", "cat": "業務行銷", "ex": "Our product offers a unique solution for small businesses."}, {"w": "effective", "pos": "adj.", "zh": "生效的；有效的", "cat": "辦公室行政", "ex": "The new travel policy is effective immediately."}, {"w": "diverse", "pos": "adj.", "zh": "多元的；迥異的", "cat": "人資招募", "ex": "Our company has a culturally diverse workforce."}, {"w": "constant", "pos": "adj.", "zh": "持續的", "cat": "業務行銷", "ex": "Constant improvement is key to customer satisfaction."}, {"w": "gross", "pos": "adj.", "zh": "總額的", "cat": "財務採購", "ex": "Our company's gross profit increased by 20 percent."}, {"w": "inexperienced", "pos": "adj.", "zh": "無經驗的", "cat": "人資招募", "ex": "The company hired inexperienced interns for the summer."}, {"w": "economic", "pos": "adj.", "zh": "經濟上的", "cat": "財務採購", "ex": "The report analyzes current economic trends."}, {"w": "relevant", "pos": "adj.", "zh": "密切相關的", "cat": "人資招募", "ex": "Her presentation included relevant case studies."}, {"w": "domestic", "pos": "adj.", "zh": "國內的；家庭的", "cat": "機場航空", "ex": "Domestic flights depart from Terminal 1."}, {"w": "ongoing", "pos": "adj.", "zh": "進行中的；持續存在的", "cat": "會議專案", "ex": "The ongoing project is scheduled to finish next month."}, {"w": "principal", "pos": "adj.", "zh": "最重要的", "cat": "交通通勤", "ex": "This is the principal highway between the two cities."}, {"w": "verbal", "pos": "adj.", "zh": "口頭的；言詞上的", "cat": "財務採購", "ex": "Verbal agreements are not legally binding."}, {"w": "spacious", "pos": "adj.", "zh": "寬敞的", "cat": "會議專案", "ex": "The office has a spacious conference room for meetings."}, {"w": "cautious", "pos": "adj.", "zh": "謹慎的；斟酌過的", "cat": "財務採購", "ex": "It's important to be cautious when reviewing contracts."}, {"w": "internal", "pos": "adj.", "zh": "內部的；國內的", "cat": "辦公室行政", "ex": "Internal communication is essential for teamwork."}, {"w": "overall", "pos": "adj.", "zh": "整體的；全部的", "cat": "業務行銷", "ex": "Overall customer satisfaction reached 95 percent."}, {"w": "fundamental", "pos": "adj.", "zh": "基礎的；根本的", "cat": "人資招募", "ex": "Communication skills are fundamental in the workplace."}, {"w": "accessible", "pos": "adj.", "zh": "可接近的；無障礙的", "cat": "旅遊住宿", "ex": "The hotel is easily accessible by subway."}, {"w": "additional", "pos": "adj.", "zh": "附加的；額外的", "cat": "財務採購", "ex": "Please contact us if you need additional information."}, {"w": "appropriate", "pos": "adj.", "zh": "適當的；恰當的", "cat": "會議專案", "ex": "Please wear appropriate attire for the formal ceremony."}, {"w": "permanent", "pos": "adj.", "zh": "長久的；永遠的", "cat": "人資招募", "ex": "She accepted a permanent position at the company."}, {"w": "abundant", "pos": "adj.", "zh": "豐富的；大量的", "cat": "旅遊住宿", "ex": "The region is abundant with natural hot springs."}, {"w": "anonymous", "pos": "adj.", "zh": "匿名的；不具名的", "cat": "辦公室行政", "ex": "Employees submitted anonymous feedback in the survey."}, {"w": "extensive", "pos": "adj.", "zh": "廣泛的", "cat": "人資招募", "ex": "He has extensive experience in project management."}, {"w": "potential", "pos": "adj./n.", "zh": "潛在的；潛力", "cat": "業務行銷", "ex": "The firm was considered a potential business partner."}, {"w": "technical", "pos": "adj.", "zh": "技術性的；專業的", "cat": "辦公室行政", "ex": "Please call the help desk for technical support."}, {"w": "essential", "pos": "adj./n.", "zh": "必要的；必需品", "cat": "辦公室行政", "ex": "Good time management is essential for productivity."}, {"w": "professional", "pos": "adj./n.", "zh": "專業的；專家", "cat": "人資招募", "ex": "He is a professional accountant with ten years of experience."}, {"w": "commercial", "pos": "adj./n.", "zh": "商業的；商業廣告", "cat": "業務行銷", "ex": "The building is located in a busy commercial district."}, {"w": "reliable", "pos": "adj.", "zh": "可靠的；可信賴的", "cat": "財務採購", "ex": "We need a reliable supplier for our raw materials."}, {"w": "efficient", "pos": "adj.", "zh": "有效率的", "cat": "辦公室行政", "ex": "The new software makes data entry much more efficient."}, {"w": "eligible", "pos": "adj.", "zh": "有資格的", "cat": "人資招募", "ex": "All full-time staff are eligible for paid vacation."}, {"w": "mandatory", "pos": "adj.", "zh": "強制的；法定的", "cat": "辦公室行政", "ex": "Attendance at the safety training is mandatory."}, {"w": "confidential", "pos": "adj.", "zh": "機密的", "cat": "辦公室行政", "ex": "This document contains confidential financial data."}, {"w": "consecutive", "pos": "adj.", "zh": "連續的；接連的", "cat": "財務採購", "ex": "The company reported three consecutive quarters of growth."}, {"w": "overdue", "pos": "adj.", "zh": "逾期未付的", "cat": "財務採購", "ex": "The invoice is now two weeks overdue."}, {"w": "defective", "pos": "adj.", "zh": "有缺陷的", "cat": "財務採購", "ex": "Customers can return any defective merchandise for a refund."}, {"w": "compatible", "pos": "adj.", "zh": "相容的；可共存的", "cat": "辦公室行政", "ex": "Check whether the software is compatible with your device."}, {"w": "sufficient", "pos": "adj.", "zh": "足夠的；充足的", "cat": "辦公室行政", "ex": "Please allow sufficient time to clear airport security."}, {"w": "prior", "pos": "adj.", "zh": "事先的", "cat": "機場航空", "ex": "Please arrive at the gate 30 minutes prior to departure."}, {"w": "exclusive", "pos": "adj.", "zh": "專屬的；獨家的", "cat": "機場航空", "ex": "The airport lounge is exclusive to business-class passengers."}, {"w": "accurate", "pos": "adj.", "zh": "準確的；精確的", "cat": "財務採購", "ex": "The accountants made sure all figures were accurate."}, {"w": "durable", "pos": "adj.", "zh": "耐用的；經久的", "cat": "財務採購", "ex": "The office chairs are made of durable materials."}, {"w": "indicate", "pos": "v.", "zh": "指出；顯示", "cat": "會議專案", "ex": "The survey results indicate high customer satisfaction."}, {"w": "occur", "pos": "v.", "zh": "發生；存在", "cat": "交通通勤", "ex": "Delays may occur due to road construction."}, {"w": "assure", "pos": "v.", "zh": "向…保證；確保", "cat": "業務行銷", "ex": "We assure you that your shipment will arrive tomorrow."}, {"w": "persuade", "pos": "v.", "zh": "說服", "cat": "業務行銷", "ex": "She persuaded the client to sign the annual contract."}, {"w": "convince", "pos": "v.", "zh": "使信服；說服", "cat": "會議專案", "ex": "He convinced the board to approve the new budget."}, {"w": "operate", "pos": "v.", "zh": "運作；運行", "cat": "交通通勤", "ex": "The airport shuttle bus operates every 15 minutes."}, {"w": "alter", "pos": "v.", "zh": "修改；改變", "cat": "旅遊住宿", "ex": "We had to alter our travel itinerary due to the typhoon."}, {"w": "maintain", "pos": "v.", "zh": "維持；保養", "cat": "業務行銷", "ex": "It is important to maintain strong relationships with clients."}, {"w": "employ", "pos": "v.", "zh": "雇用", "cat": "人資招募", "ex": "The firm employs over 200 technicians nationwide."}, {"w": "assemble", "pos": "v.", "zh": "組裝；集合", "cat": "辦公室行政", "ex": "It took an hour to assemble the new office desks."}, {"w": "assign", "pos": "v.", "zh": "指派；分配", "cat": "會議專案", "ex": "The supervisor will assign tasks to each team member."}, {"w": "approve", "pos": "v.", "zh": "批准；同意", "cat": "財務採購", "ex": "The finance director approved the travel expense report."}, {"w": "suggest", "pos": "v.", "zh": "指出；建議", "cat": "會議專案", "ex": "I suggest that we book the flight tickets early."}, {"w": "conclude", "pos": "v.", "zh": "下結論；結束", "cat": "會議專案", "ex": "The chairperson concluded the meeting on time."}, {"w": "submit", "pos": "v.", "zh": "提交", "cat": "財務採購", "ex": "Please submit your receipts by Friday for reimbursement."}, {"w": "activate", "pos": "v.", "zh": "啟動", "cat": "辦公室行政", "ex": "Use your employee badge to activate the elevator."}, {"w": "claim", "pos": "v.", "zh": "認領；聲稱", "cat": "機場航空", "ex": "Passengers can claim their luggage at Carousel 3."}, {"w": "adjust", "pos": "v.", "zh": "調整；適應", "cat": "會議專案", "ex": "We had to adjust the schedule for next week's seminar."}, {"w": "promote", "pos": "v.", "zh": "促銷；推廣；升遷", "cat": "業務行銷", "ex": "The company launched a campaign to promote its new app."}, {"w": "settle", "pos": "v.", "zh": "解決；結清", "cat": "財務採購", "ex": "Please settle your hotel bill at the front desk before checkout."}, {"w": "revise", "pos": "v.", "zh": "修改；修訂", "cat": "會議專案", "ex": "We must revise the proposal based on the client's feedback."}, {"w": "locate", "pos": "v.", "zh": "定位；位於", "cat": "旅遊住宿", "ex": "The pharmacy is conveniently located next to the clinic."}, {"w": "demonstrate", "pos": "v.", "zh": "示範；顯示", "cat": "辦公室行政", "ex": "The technician will demonstrate how to use the photocopier."}, {"w": "quote", "pos": "v.", "zh": "報價", "cat": "財務採購", "ex": "The supplier quoted $5,000 for the office renovation."}, {"w": "withdraw", "pos": "v.", "zh": "提取；撤離", "cat": "財務採購", "ex": "You can withdraw foreign currency at the airport ATM."}, {"w": "anticipate", "pos": "v.", "zh": "預期；預料", "cat": "交通通勤", "ex": "We anticipate heavy traffic during the holiday weekend."}, {"w": "exceed", "pos": "v.", "zh": "超過；勝過", "cat": "機場航空", "ex": "Your carry-on bag must not exceed the weight limit."}, {"w": "appoint", "pos": "v.", "zh": "任命；安排時間", "cat": "人資招募", "ex": "The board appointed a new supervisor for the sales division."}, {"w": "customize", "pos": "v.", "zh": "客製化", "cat": "業務行銷", "ex": "We can customize the travel package to fit your budget."}, {"w": "accommodate", "pos": "v.", "zh": "容納；提供住宿", "cat": "旅遊住宿", "ex": "The conference hall can accommodate up to 500 guests."}, {"w": "accompany", "pos": "v.", "zh": "伴隨；陪同", "cat": "業務行銷", "ex": "She will accompany the manager on the overseas trip."}, {"w": "relocate", "pos": "v.", "zh": "搬遷", "cat": "辦公室行政", "ex": "The firm will relocate to a larger building next month."}, {"w": "notify", "pos": "v.", "zh": "通知；告知", "cat": "機場航空", "ex": "The airline will notify passengers of any gate changes."}, {"w": "allocate", "pos": "v.", "zh": "分配；分派", "cat": "財務採購", "ex": "Management allocated additional funds to the marketing team."}, {"w": "retrieve", "pos": "v.", "zh": "檢索；取回", "cat": "辦公室行政", "ex": "I need to retrieve the file from the backup database."}, {"w": "estimate", "pos": "v./n.", "zh": "預估；估價", "cat": "財務採購", "ex": "They estimate the repair will take two business days."}, {"w": "review", "pos": "n./v.", "zh": "審核；評價", "cat": "辦公室行政", "ex": "I will review the contract before submitting it."}, {"w": "address", "pos": "v./n.", "zh": "處理；演說；地址", "cat": "辦公室行政", "ex": "The manager held a meeting to address customer complaints."}, {"w": "decline", "pos": "v./n.", "zh": "減少；衰退；婉拒", "cat": "會議專案", "ex": "He politely declined the invitation due to a prior appointment."}, {"w": "achieve", "pos": "v.", "zh": "達成；實現", "cat": "會議專案", "ex": "She worked hard to achieve her TOEIC score goal."}, {"w": "contribute", "pos": "v.", "zh": "貢獻；出力", "cat": "會議專案", "ex": "Every team member contributed to the successful launch."}, {"w": "extend", "pos": "v.", "zh": "延長；擴展", "cat": "旅遊住宿", "ex": "I would like to extend my hotel stay by two nights."}, {"w": "affect", "pos": "v.", "zh": "影響", "cat": "機場航空", "ex": "Bad weather may affect departing flights tonight."}, {"w": "involve", "pos": "v.", "zh": "涉及；包含", "cat": "會議專案", "ex": "The project involves close collaboration between departments."}, {"w": "ensure", "pos": "v.", "zh": "確保", "cat": "辦公室行政", "ex": "Please double-check the form to ensure all details are accurate."}, {"w": "acknowledge", "pos": "v.", "zh": "確認收到；認可", "cat": "辦公室行政", "ex": "Please reply to acknowledge receipt of this email."}, {"w": "adopt", "pos": "v.", "zh": "採用；採納", "cat": "辦公室行政", "ex": "The company decided to adopt a new accounting system."}, {"w": "consult", "pos": "v.", "zh": "諮詢；查閱", "cat": "藥局醫療", "ex": "Consult a pharmacist if you have questions about the medicine."}, {"w": "obtain", "pos": "v.", "zh": "獲得；得到", "cat": "機場航空", "ex": "You can obtain a boarding pass at the self-service kiosk."}, {"w": "conduct", "pos": "v.", "zh": "進行；處理", "cat": "業務行銷", "ex": "The team conducted a survey on commuter habits."}, {"w": "distribute", "pos": "v.", "zh": "分發；分配；經銷", "cat": "會議專案", "ex": "The assistant distributed copies of the agenda before the meeting."}, {"w": "modify", "pos": "v.", "zh": "修改", "cat": "旅遊住宿", "ex": "You can modify your reservation online free of charge."}, {"w": "renew", "pos": "v.", "zh": "延長期限；續約", "cat": "機場航空", "ex": "Remember to renew your passport before booking international flights."}, {"w": "monitor", "pos": "n./v.", "zh": "監視器；監控", "cat": "辦公室行政", "ex": "Please monitor the shipment status online."}, {"w": "highlight", "pos": "v./n.", "zh": "強調；最精彩部分", "cat": "會議專案", "ex": "The speaker highlighted the importance of punctuality."}, {"w": "boost", "pos": "v./n.", "zh": "增強；促進", "cat": "業務行銷", "ex": "The discount promotion helped boost weekend sales."}, {"w": "release", "pos": "v./n.", "zh": "發表；發行；釋放", "cat": "業務行銷", "ex": "The company released its annual financial statement."}, {"w": "delegate", "pos": "v./n.", "zh": "委派；代表人", "cat": "會議專案", "ex": "The manager delegated the travel arrangements to her assistant."}, {"w": "access", "pos": "n./v.", "zh": "有權使用；進入", "cat": "旅遊住宿", "ex": "Hotel guests have free access to the fitness center."}, {"w": "conflict", "pos": "n./v.", "zh": "衝突", "cat": "會議專案", "ex": "The meeting was moved due to a scheduling conflict."}, {"w": "impact", "pos": "n./v.", "zh": "衝擊；影響", "cat": "交通通勤", "ex": "The rail strike had a major impact on daily commuters."}, {"w": "forecast", "pos": "n./v.", "zh": "預測；預報", "cat": "機場航空", "ex": "Check the weather forecast before your departure."}, {"w": "track", "pos": "v./n.", "zh": "追蹤；記錄進展", "cat": "交通通勤", "ex": "You can track your shipment using the tracking number."}, {"w": "attempt", "pos": "v./n.", "zh": "試圖；嘗試", "cat": "辦公室行政", "ex": "We attempted to contact the supplier by phone."}, {"w": "file", "pos": "v./n.", "zh": "歸檔；檔案", "cat": "辦公室行政", "ex": "Please file all expense receipts in the cabinet."}, {"w": "concern", "pos": "v./n.", "zh": "使擔心；涉及", "cat": "藥局醫療", "ex": "Patient safety is our primary concern at the clinic."}, {"w": "function", "pos": "v./n.", "zh": "運作；功能", "cat": "辦公室行政", "ex": "The office printer is not functioning properly."}, {"w": "consent", "pos": "n.", "zh": "許可；同意", "cat": "藥局醫療", "ex": "Patients must sign a consent form before the procedure."}, {"w": "inquiry", "pos": "n.", "zh": "疑問；詢問", "cat": "業務行銷", "ex": "Customer service responds to every inquiry within 24 hours."}, {"w": "minutes", "pos": "n.", "zh": "會議紀錄", "cat": "會議專案", "ex": "The secretary took detailed minutes during the board meeting."}, {"w": "logistics", "pos": "n.", "zh": "物流；後勤", "cat": "交通通勤", "ex": "The logistics department coordinates all overseas shipments."}, {"w": "compliance", "pos": "n.", "zh": "遵守；合規", "cat": "辦公室行政", "ex": "The company ensured full compliance with safety regulations."}]}];
+      var STORAGE_MASTERED = "toeic600_1month_mastered_v1";
+      var STORAGE_SCORES = "toeic600_1month_scores_v1";
+
+      var THEME_CATEGORIES = [
+        { id: "all_themes", label: "📚 全部主題 (480)" },
+        { id: "旅遊住宿", label: "🧳 旅遊住宿" },
+        { id: "機場航空", label: "✈️ 機場航空" },
+        { id: "交通通勤", label: "🚆 交通通勤" },
+        { id: "藥局醫療", label: "💊 藥局醫療" },
+        { id: "辦公室行政", label: "🏢 辦公室行政" },
+        { id: "會議專案", label: "📋 會議專案" },
+        { id: "財務採購", label: "💳 財務採購" },
+        { id: "業務行銷", label: "📢 業務行銷" },
+        { id: "人資招募", label: "👔 人資招募" },
+        { id: "餐飲消費", label: "🍽️ 餐飲消費" }
+      ];
+
+      var viewMode = "weekly"; // "weekly" | "theme"
+      var activeWeek = 1;
+      var activeDayIdx = -1; // -1 means full week (all 120 words), 0..6 means Mon..Sun
+      var activeTheme = "旅遊住宿";
+      var currentFilter = "all";
+      var searchKeyword = "";
+      var masteredMap = loadMastered();
+      var autoPlayTimer = null;
+
+      function loadMastered() {
+        try {
+          var raw = localStorage.getItem(STORAGE_MASTERED);
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && typeof parsed === "object") return parsed;
+          }
+        } catch (e) {}
+        return {};
+      }
+
+      function saveMastered() {
+        try {
+          localStorage.setItem(STORAGE_MASTERED, JSON.stringify(masteredMap));
+        } catch (e) {}
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function getAllWordsFlat() {
+        var list = [];
+        WEEKS_DATA.forEach(function (wk) {
+          wk.words.forEach(function (w) { list.push(w); });
+        });
+        return list;
+      }
+
+      /* -----------------------------
+         1. Speech Synthesis (US / UK / AU)
+      ----------------------------- */
+      var accentSelect = document.getElementById("accent-select");
+      var rateSelect = document.getElementById("rate-select");
+
+      function speakText(text, onEndCallback) {
+        if (!("speechSynthesis" in window)) {
+          alert("您的瀏覽器不支援語音朗讀功能，建議使用 Chrome、Edge 或 Safari。");
+          return;
+        }
+        window.speechSynthesis.cancel();
+        var utter = new SpeechSynthesisUtterance(text);
+        var lang = accentSelect.value || "en-US";
+        utter.lang = lang;
+        utter.rate = Number(rateSelect.value) || 0.95;
+
+        var voices = window.speechSynthesis.getVoices();
+        var matched = voices.find(function (v) { return v.lang === lang; }) ||
+                      voices.find(function (v) { return v.lang && v.lang.startsWith("en"); });
+        if (matched) utter.voice = matched;
+
+        if (typeof onEndCallback === "function") {
+          utter.onend = onEndCallback;
+          utter.onerror = onEndCallback;
+        }
+        window.speechSynthesis.speak(utter);
+      }
+
+      if ("speechSynthesis" in window) {
+        window.speechSynthesis.getVoices();
+        window.speechSynthesis.onvoiceschanged = function () {
+          window.speechSynthesis.getVoices();
+        };
+      }
+
+      document.getElementById("test-voice-btn").addEventListener("click", function () {
+        speakText("Welcome to your one-month TOEIC six hundred vocabulary camp!");
+      });
+
+      function stopAutoPlay() {
+        if (autoPlayTimer) {
+          clearTimeout(autoPlayTimer);
+          autoPlayTimer = null;
+        }
+        if ("speechSynthesis" in window) {
+          window.speechSynthesis.cancel();
+        }
+      }
+
+      document.getElementById("stop-audio-btn").addEventListener("click", stopAutoPlay);
+
+      /* -----------------------------
+         2. Active List Resolver
+      ----------------------------- */
+      function getCurrentBaseWords() {
+        if (viewMode === "weekly") {
+          var wkObj = WEEKS_DATA.find(function (w) { return w.week === activeWeek; }) || WEEKS_DATA[0];
+          if (activeDayIdx >= 0 && wkObj.daily_plan[activeDayIdx]) {
+            var rng = wkObj.daily_plan[activeDayIdx].range;
+            return wkObj.words.slice(rng[0], rng[1]);
+          }
+          return wkObj.words;
+        } else {
+          var all = getAllWordsFlat();
+          if (activeTheme === "all_themes") return all;
+          return all.filter(function (item) { return item.cat === activeTheme; });
+        }
+      }
+
+      /* -----------------------------
+         3. Progress & Navigation Renders
+      ----------------------------- */
+      function updateGlobalProgress() {
+        var totalWords = 0;
+        var totalDone = 0;
+        var completedWeeks = 0;
+
+        WEEKS_DATA.forEach(function (wk, idx) {
+          var wkDone = 0;
+          wk.words.forEach(function (item) {
+            totalWords++;
+            if (masteredMap[item.w]) {
+              totalDone++;
+              wkDone++;
+            }
+          });
+          if (wkDone === wk.words.length) completedWeeks++;
+          var statEl = document.getElementById("wk" + (idx + 1) + "-stat");
+          if (statEl) statEl.textContent = wkDone + " / " + wk.words.length + " 字已精熟";
+        });
+
+        var pct = totalWords ? Math.round((totalDone / totalWords) * 100) : 0;
+        document.getElementById("total-mastered-text").textContent =
+          totalDone + " / " + totalWords + " 字（" + pct + "%）";
+        document.getElementById("completed-weeks-badge").textContent =
+          "已完成週數：" + completedWeeks + " / 4 週";
+        document.getElementById("total-progress-fill").style.width = pct + "%";
+        document.getElementById("total-progress-bar").setAttribute("aria-valuenow", String(totalDone));
+      }
+
+      function renderWeekGrid() {
+        var grid = document.getElementById("week-grid");
+        grid.innerHTML = WEEKS_DATA.map(function (wk) {
+          var done = wk.words.filter(function (i) { return !!masteredMap[i.w]; }).length;
+          var total = wk.words.length;
+          var pct = Math.round((done / total) * 100);
+          var isSel = wk.week === activeWeek;
+          return (
+            '<button type="button" class="week-btn" role="tab" aria-selected="' + (isSel ? "true" : "false") + '" data-week="' + wk.week + '">' +
+            '<div class="week-btn-top">' +
+            '<span>Week ' + wk.week + (done === total ? " ✓" : "") + '</span>' +
+            '<span>' + done + '/' + total + '</span>' +
+            '</div>' +
+            '<div class="week-btn-sub">平日24字/日・假日盤點</div>' +
+            '<div class="mini-bar"><div class="mini-bar-fill" style="width:' + pct + '%;"></div></div>' +
+            '</button>'
+          );
+        }).join("");
+
+        var wkObj = WEEKS_DATA.find(function (w) { return w.week === activeWeek; }) || WEEKS_DATA[0];
+        var schedEl = document.getElementById("daily-schedule-grid");
+        schedEl.innerHTML = wkObj.daily_plan.map(function (dp, idx) {
+          var isWeekend = idx >= 5;
+          var isPressed = activeDayIdx === idx;
+          var sliceWords = wkObj.words.slice(dp.range[0], dp.range[1]);
+          var sliceDone = sliceWords.filter(function (i) { return !!masteredMap[i.w]; }).length;
+          return (
+            '<button type="button" class="day-pill-btn ' + (isWeekend ? "is-weekend" : "") + '" aria-pressed="' + (isPressed ? "true" : "false") + '" data-day-idx="' + idx + '">' +
+            '<div><strong>' + escapeHtml(dp.day) + '</strong></div>' +
+            '<div style="font-size:0.74rem; margin-top:2px;">' + (isWeekend ? "複習盤點" : (sliceDone + "/" + sliceWords.length + " 字")) + '</div>' +
+            '</button>'
+          );
+        }).join("");
+      }
+
+      function renderThemeTabs() {
+        var allWords = getAllWordsFlat();
+        var grid = document.getElementById("theme-tabs-grid");
+        grid.innerHTML = THEME_CATEGORIES.map(function (cat) {
+          var count = (cat.id === "all_themes")
+            ? allWords.length
+            : allWords.filter(function (w) { return w.cat === cat.id; }).length;
+          var isSel = activeTheme === cat.id;
+          return (
+            '<button type="button" class="theme-tab-btn" role="tab" aria-selected="' + (isSel ? "true" : "false") + '" data-theme="' + escapeHtml(cat.id) + '">' +
+            escapeHtml(cat.label) + " (" + count + ")" +
+            '</button>'
+          );
+        }).join("");
+      }
+
+      function renderVocabPanel(animate) {
+        var baseWords = getCurrentBaseWords();
+        var doneCount = baseWords.filter(function (i) { return !!masteredMap[i.w]; }).length;
+
+        if (viewMode === "weekly") {
+          var wkObj = WEEKS_DATA.find(function (w) { return w.week === activeWeek; }) || WEEKS_DATA[0];
+          document.getElementById("panel-badge").textContent = wkObj.tier;
+          if (activeDayIdx >= 0 && wkObj.daily_plan[activeDayIdx]) {
+            var dp = wkObj.daily_plan[activeDayIdx];
+            document.getElementById("panel-title").textContent =
+              "Week " + wkObj.week + "・" + dp.day + "｜" + dp.focus;
+            document.getElementById("panel-desc").textContent =
+              activeDayIdx >= 5
+                ? "假日建議切換下方「只看未打勾」，把平日沒記熟的單字用發音連播跟讀並做測驗盤點！（再點一次日期按鈕可看全週 120 字）"
+                : "今日平日任務共 " + baseWords.length + " 個單字，建議搭配例句朗讀記憶。（再點一次日期按鈕可看全週 120 字）";
+          } else {
+            document.getElementById("panel-title").textContent = wkObj.title;
+            document.getElementById("panel-desc").textContent = wkObj.desc;
+          }
+        } else {
+          var themeObj = THEME_CATEGORIES.find(function (t) { return t.id === activeTheme; }) || THEME_CATEGORIES[0];
+          document.getElementById("panel-badge").textContent = "主題式情境分類";
+          document.getElementById("panel-title").textContent = themeObj.label + " 高頻單字庫";
+          document.getElementById("panel-desc").textContent =
+            "依多益常見對話與閱讀情境彙整，適合集中熟悉該場景的專有名詞與固定搭配。";
+        }
+
+        document.getElementById("panel-count-badge").textContent =
+          "本區進度：" + doneCount + " / " + baseWords.length;
+
+        var filtered = baseWords.filter(function (item) {
+          var isDone = !!masteredMap[item.w];
+          if (currentFilter === "mastered" && !isDone) return false;
+          if (currentFilter === "unmastered" && isDone) return false;
+          if (searchKeyword) {
+            var q = searchKeyword.toLowerCase();
+            if (item.w.toLowerCase().indexOf(q) === -1 && item.zh.indexOf(searchKeyword) === -1) {
+              return false;
+            }
+          }
+          return true;
+        });
+
+        var listEl = document.getElementById("word-list");
+        if (filtered.length === 0) {
+          listEl.innerHTML =
+            '<div style="grid-column:1/-1; text-align:center; padding:24px; background:#F7F9FC; border:2px solid #1B2942; border-radius:16px;">目前篩選條件下沒有單字（若已完成全部單字，恭喜你！）。</div>';
+        } else {
+          listEl.innerHTML = filtered.map(function (item) {
+            var checked = !!masteredMap[item.w];
+            return (
+              '<article class="word-card ' + (checked ? "is-mastered" : "") + '">' +
+              '<div>' +
+              '<div class="word-top">' +
+              '<div class="word-main">' +
+              '<span class="word-en">' + escapeHtml(item.w) + '</span>' +
+              '<span class="word-pos">' + escapeHtml(item.pos) + '</span>' +
+              '<span class="word-cat-tag">' + escapeHtml(item.cat) + '</span>' +
+              '</div>' +
+              '<label class="master-check">' +
+              '<input type="checkbox" data-word="' + escapeHtml(item.w) + '" ' + (checked ? "checked" : "") + ' />' +
+              '<span>已背熟</span>' +
+              '</label>' +
+              '</div>' +
+              '<div class="word-zh" style="margin-top:4px;">' + escapeHtml(item.zh) + '</div>' +
+              '</div>' +
+              '<div class="word-ex">' + escapeHtml(item.ex) + '</div>' +
+              '<div class="word-actions">' +
+              '<button type="button" class="btn btn-sky btn-sm" data-speak="' + escapeHtml(item.w) + '">🔊 念單字</button>' +
+              '<button type="button" class="btn btn-purple btn-sm" data-speak="' + escapeHtml(item.ex) + '">🗣️ 念例句</button>' +
+              '</div>' +
+              '</article>'
+            );
+          }).join("");
+        }
+
+        if (animate) {
+          var panel = document.getElementById("vocab-panel");
+          panel.classList.remove("animate-bounce");
+          void panel.offsetWidth;
+          panel.classList.add("animate-bounce");
+        }
+      }
+
+      function refreshAllViews(animatePanel) {
+        updateGlobalProgress();
+        if (viewMode === "weekly") {
+          document.getElementById("weekly-nav-container").style.display = "block";
+          document.getElementById("theme-nav-container").style.display = "none";
+          renderWeekGrid();
+        } else {
+          document.getElementById("weekly-nav-container").style.display = "none";
+          document.getElementById("theme-nav-container").style.display = "block";
+          renderThemeTabs();
+        }
+        renderVocabPanel(animatePanel);
+      }
+
+      /* View Mode Switcher */
+      document.querySelectorAll(".mode-tab-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          stopAutoPlay();
+          viewMode = btn.getAttribute("data-view");
+          document.querySelectorAll(".mode-tab-btn").forEach(function (b) {
+            b.setAttribute("aria-selected", b === btn ? "true" : "false");
+          });
+          refreshAllViews(true);
+        });
+      });
+
+      /* Week & Day Clicks */
+      document.getElementById("week-grid").addEventListener("click", function (e) {
+        var btn = e.target.closest("button[data-week]");
+        if (!btn) return;
+        stopAutoPlay();
+        activeWeek = Number(btn.getAttribute("data-week"));
+        activeDayIdx = -1;
+        refreshAllViews(true);
+      });
+
+      document.getElementById("daily-schedule-grid").addEventListener("click", function (e) {
+        var btn = e.target.closest("button[data-day-idx]");
+        if (!btn) return;
+        stopAutoPlay();
+        var clickedIdx = Number(btn.getAttribute("data-day-idx"));
+        activeDayIdx = (activeDayIdx === clickedIdx) ? -1 : clickedIdx;
+        if (clickedIdx >= 5 && activeDayIdx === clickedIdx) {
+          // Auto switch to unmastered view on weekend review click for convenience
+          currentFilter = "unmastered";
+          document.querySelectorAll(".filter-btn").forEach(function (b) {
+            if (b.getAttribute("data-filter") === "unmastered") {
+              b.classList.remove("btn-white");
+            } else {
+              b.classList.add("btn-white");
+            }
+          });
+        }
+        refreshAllViews(true);
+      });
+
+      /* Theme Tab Clicks */
+      document.getElementById("theme-tabs-grid").addEventListener("click", function (e) {
+        var btn = e.target.closest("button[data-theme]");
+        if (!btn) return;
+        stopAutoPlay();
+        activeTheme = btn.getAttribute("data-theme");
+        refreshAllViews(true);
+      });
+
+      /* Word Checkbox & Speak */
+      document.getElementById("word-list").addEventListener("change", function (e) {
+        var cb = e.target;
+        if (cb.tagName !== "INPUT" || cb.type !== "checkbox") return;
+        var word = cb.getAttribute("data-word");
+        if (!word) return;
+        if (cb.checked) {
+          masteredMap[word] = true;
+        } else {
+          delete masteredMap[word];
+        }
+        saveMastered();
+        refreshAllViews(false);
+      });
+
+      document.getElementById("word-list").addEventListener("click", function (e) {
+        var btn = e.target.closest("button[data-speak]");
+        if (!btn) return;
+        stopAutoPlay();
+        speakText(btn.getAttribute("data-speak"));
+      });
+
+      /* Filters & Search */
+      document.querySelectorAll(".filter-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          currentFilter = btn.getAttribute("data-filter");
+          document.querySelectorAll(".filter-btn").forEach(function (b) {
+            if (b === btn) {
+              b.classList.remove("btn-white");
+            } else {
+              b.classList.add("btn-white");
+            }
+          });
+          renderVocabPanel(false);
+        });
+      });
+
+      document.getElementById("word-search-input").addEventListener("input", function (e) {
+        searchKeyword = e.target.value.trim();
+        renderVocabPanel(false);
+      });
+
+      document.getElementById("check-all-btn").addEventListener("click", function () {
+        var baseWords = getCurrentBaseWords();
+        if (!baseWords.length) return;
+        var allDone = baseWords.every(function (i) { return !!masteredMap[i.w]; });
+        baseWords.forEach(function (i) {
+          if (allDone) {
+            delete masteredMap[i.w];
+          } else {
+            masteredMap[i.w] = true;
+          }
+        });
+        saveMastered();
+        refreshAllViews(false);
+      });
+
+      document.getElementById("reset-progress-btn").addEventListener("click", function () {
+        if (Object.keys(masteredMap).length === 0) return;
+        if (!confirm("確定要清除全部 480 字的打勾紀錄嗎？")) return;
+        masteredMap = {};
+        saveMastered();
+        refreshAllViews(false);
+      });
+
+      document.getElementById("play-list-all-btn").addEventListener("click", function () {
+        stopAutoPlay();
+        var baseWords = getCurrentBaseWords();
+        var queue = baseWords.filter(function (i) { return !masteredMap[i.w]; });
+        if (queue.length === 0) queue = baseWords.slice();
+
+        var idx = 0;
+        function playNext() {
+          if (idx >= queue.length) return;
+          var current = queue[idx++];
+          speakText(current.w + ". " + current.ex, function () {
+            autoPlayTimer = setTimeout(playNext, 700);
+          });
+        }
+        playNext();
+      });
+
+      /* -----------------------------
+         4. Interactive Quiz Engine
+      ----------------------------- */
+      var quizState = {
+        questions: [],
+        index: 0,
+        score: 0,
+        answered: false
+      };
+
+      function shuffleArray(arr) {
+        var copy = arr.slice();
+        for (var i = copy.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var tmp = copy[i];
+          copy[i] = copy[j];
+          copy[j] = tmp;
+        }
+        return copy;
+      }
+
+      function buildQuiz() {
+        stopAutoPlay();
+        var scope = document.getElementById("quiz-scope").value;
+        var mode = document.getElementById("quiz-mode").value;
+        var count = Number(document.getElementById("quiz-count").value) || 10;
+        var allFlat = getAllWordsFlat();
+        var pool = [];
+
+        if (scope === "current") {
+          pool = getCurrentBaseWords().slice();
+        } else if (scope === "week1") {
+          pool = WEEKS_DATA[0].words.slice();
+        } else if (scope === "week2") {
+          pool = WEEKS_DATA[1].words.slice();
+        } else if (scope === "week3") {
+          pool = WEEKS_DATA[2].words.slice();
+        } else if (scope === "week4") {
+          pool = WEEKS_DATA[3].words.slice();
+        } else if (scope === "unmastered") {
+          pool = allFlat.filter(function (w) { return !masteredMap[w.w]; });
+          if (pool.length < 4) pool = allFlat;
+        } else {
+          pool = allFlat;
+        }
+
+        if (pool.length === 0) pool = allFlat;
+        var picked = shuffleArray(pool).slice(0, Math.min(count, pool.length));
+        quizState.questions = picked.map(function (target) {
+          var distractors = shuffleArray(
+            allFlat.filter(function (item) { return item.w !== target.w; })
+          ).slice(0, 3);
+          var choices = shuffleArray([target].concat(distractors));
+          return {
+            target: target,
+            choices: choices,
+            mode: mode
+          };
+        });
+        quizState.index = 0;
+        quizState.score = 0;
+        quizState.answered = false;
+        renderQuizQuestion();
+      }
+
+      function renderQuizQuestion() {
+        var total = quizState.questions.length;
+        var promptCard = document.getElementById("quiz-prompt-card");
+        var optionsEl = document.getElementById("quiz-options");
+        var feedbackEl = document.getElementById("quiz-feedback");
+        var nextBtn = document.getElementById("next-question-btn");
+
+        feedbackEl.style.display = "none";
+        nextBtn.style.display = "none";
+
+        if (quizState.index >= total) {
+          var pct = total ? Math.round((quizState.score / total) * 100) : 0;
+          document.getElementById("quiz-progress-badge").textContent = "測驗完成！";
+          document.getElementById("quiz-score-badge").textContent =
+            "最終得分：" + quizState.score + " / " + total + "（" + pct + "%）";
+          promptCard.innerHTML =
+            '<div style="font-size:1.4rem; font-weight:900; margin-bottom:8px;">🎉 本回合測驗完成！</div>' +
+            '<p>答對 <strong>' + quizState.score + '</strong> 題，共 <strong>' + total + '</strong> 題（正確率 ' + pct + '%）。</p>' +
+            '<button type="button" class="btn" style="margin-top:14px;" id="restart-quiz-inline">再測一輪</button>';
+          optionsEl.innerHTML = "";
+          document.getElementById("restart-quiz-inline").addEventListener("click", buildQuiz);
+          return;
+        }
+
+        var q = quizState.questions[quizState.index];
+        quizState.answered = false;
+
+        document.getElementById("quiz-progress-badge").textContent =
+          "第 " + (quizState.index + 1) + " / " + total + " 題";
+        document.getElementById("quiz-score-badge").textContent =
+          "目前得分：" + quizState.score;
+
+        if (q.mode === "listening") {
+          promptCard.innerHTML =
+            '<div style="font-size:0.85rem; font-weight:700; margin-bottom:8px;">🎧 請聆聽單字發音，選出正確的中文解釋：</div>' +
+            '<button type="button" class="btn btn-bright" id="quiz-replay-btn" style="font-size:1.05rem; padding:10px 22px;">🔊 再聽一次發音</button>';
+          document.getElementById("quiz-replay-btn").addEventListener("click", function () {
+            speakText(q.target.w);
+          });
+          speakText(q.target.w);
+        } else if (q.mode === "en2zh") {
+          promptCard.innerHTML =
+            '<div style="font-size:0.85rem; font-weight:700; margin-bottom:6px;">📖 請選出此單字的正確中文意思：</div>' +
+            '<div style="font-size:1.8rem; font-weight:900; color:#263B5E;">' + escapeHtml(q.target.w) + ' <span class="word-pos">' + escapeHtml(q.target.pos) + '</span></div>' +
+            '<button type="button" class="btn btn-sky btn-sm" style="margin-top:8px;" id="quiz-speak-word-btn">🔊 聽發音</button>';
+          document.getElementById("quiz-speak-word-btn").addEventListener("click", function () {
+            speakText(q.target.w);
+          });
+        } else {
+          promptCard.innerHTML =
+            '<div style="font-size:0.85rem; font-weight:700; margin-bottom:6px;">✍️ 請選出符合此中文意思的英文單字：</div>' +
+            '<div style="font-size:1.45rem; font-weight:900; color:#263B5E;">' + escapeHtml(q.target.zh) + ' <span class="word-pos">' + escapeHtml(q.target.pos) + '</span></div>';
+        }
+
+        optionsEl.innerHTML = q.choices.map(function (choice, i) {
+          var labelText = (q.mode === "zh2en") ? choice.w : choice.zh;
+          return (
+            '<button type="button" class="opt-btn" data-choice-word="' + escapeHtml(choice.w) + '">' +
+            String.fromCharCode(65 + i) + ". " + escapeHtml(labelText) +
+            '</button>'
+          );
+        }).join("");
+      }
+
+      document.getElementById("quiz-options").addEventListener("click", function (e) {
+        var btn = e.target.closest("button[data-choice-word]");
+        if (!btn || quizState.answered) return;
+        quizState.answered = true;
+
+        var q = quizState.questions[quizState.index];
+        var chosenWord = btn.getAttribute("data-choice-word");
+        var isCorrect = chosenWord === q.target.w;
+
+        if (isCorrect) {
+          quizState.score++;
+        }
+
+        document.querySelectorAll("#quiz-options .opt-btn").forEach(function (b) {
+          b.disabled = true;
+          var w = b.getAttribute("data-choice-word");
+          if (w === q.target.w) {
+            b.classList.add("opt-correct");
+          } else if (b === btn && !isCorrect) {
+            b.classList.add("opt-wrong");
+          }
+        });
+
+        document.getElementById("quiz-score-badge").textContent =
+          "目前得分：" + quizState.score;
+
+        var feedbackEl = document.getElementById("quiz-feedback");
+        feedbackEl.style.display = "block";
+        feedbackEl.innerHTML =
+          '<div style="font-weight:900; margin-bottom:4px;">' +
+          (isCorrect ? "✅ 答對了！" : "❌ 答錯了，正確答案是：") +
+          escapeHtml(q.target.w) + " (" + escapeHtml(q.target.pos) + ") — " + escapeHtml(q.target.zh) +
+          '</div>' +
+          '<div style="font-size:0.88rem; margin-bottom:8px;">例句：' + escapeHtml(q.target.ex) + '</div>' +
+          '<div style="display:flex; gap:8px; flex-wrap:wrap;">' +
+          '<button type="button" class="btn btn-sky btn-sm" id="fb-speak-ex">🗣️ 聽例句發音</button>' +
+          '<button type="button" class="btn btn-purple btn-sm" id="fb-uncheck-word">↺ 取消精熟勾選（放回複習）</button>' +
+          '</div>';
+
+        document.getElementById("fb-speak-ex").addEventListener("click", function () {
+          speakText(q.target.w + ". " + q.target.ex);
+        });
+
+        document.getElementById("fb-uncheck-word").addEventListener("click", function () {
+          delete masteredMap[q.target.w];
+          saveMastered();
+          refreshAllViews(false);
+          this.textContent = "✓ 已放回未熟清單";
+          this.disabled = true;
+        });
+
+        var nextBtn = document.getElementById("next-question-btn");
+        nextBtn.style.display = "inline-flex";
+        nextBtn.textContent = (quizState.index + 1 >= quizState.questions.length) ? "查看測驗結果 →" : "下一題 →";
+      });
+
+      document.getElementById("next-question-btn").addEventListener("click", function () {
+        quizState.index++;
+        renderQuizQuestion();
+      });
+
+      document.getElementById("start-quiz-btn").addEventListener("click", buildQuiz);
+
+      /* -----------------------------
+         5. Mock Score Tracker
+      ----------------------------- */
+      var defaultScores = [
+        { id: "s_init", date: "2026-12-03", l: 220, r: 200, note: "起跑基準分數（420 分）" }
+      ];
+
+      function loadScores() {
+        try {
+          var raw = localStorage.getItem(STORAGE_SCORES);
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) return parsed;
+          }
+        } catch (e) {}
+        return defaultScores.slice();
+      }
+
+      var scoresList = loadScores();
+
+      function saveScores() {
+        try {
+          localStorage.setItem(STORAGE_SCORES, JSON.stringify(scoresList));
+        } catch (e) {}
+      }
+
+      function renderScores() {
+        var tbody = document.getElementById("score-tbody");
+        if (scoresList.length === 0) {
+          tbody.innerHTML = '<tr><td colspan="6" style="text-align:center; padding:16px;">尚無模擬考紀錄，從上方新增第一筆成績吧！</td></tr>';
+          return;
+        }
+        tbody.innerHTML = scoresList.map(function (row) {
+          var total = Number(row.l) + Number(row.r);
+          var badgeClass = total >= 600 ? "badge-bright" : "badge-purple";
+          return (
+            "<tr>" +
+            "<td>" + escapeHtml(row.date) + "</td>" +
+            "<td>" + escapeHtml(row.l) + "</td>" +
+            "<td>" + escapeHtml(row.r) + "</td>" +
+            '<td><span class="badge ' + badgeClass + '">' + total + " 分" + (total >= 600 ? " 🎉" : "") + "</span></td>" +
+            "<td>" + escapeHtml(row.note) + "</td>" +
+            '<td><button type="button" class="btn btn-purple btn-sm" data-del-score="' + escapeHtml(row.id) + '">刪除</button></td>' +
+            "</tr>"
+          );
+        }).join("");
+      }
+
+      document.getElementById("score-form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var dateVal = document.getElementById("score-date").value;
+        var lVal = Number(document.getElementById("score-l").value) || 0;
+        var rVal = Number(document.getElementById("score-r").value) || 0;
+        var noteVal = document.getElementById("score-note").value.trim();
+        if (!dateVal || !noteVal) return;
+
+        scoresList.push({
+          id: "sc_" + Date.now(),
+          date: dateVal,
+          l: lVal,
+          r: rVal,
+          note: noteVal
+        });
+        saveScores();
+        renderScores();
+        e.target.reset();
+      });
+
+      document.getElementById("score-tbody").addEventListener("click", function (e) {
+        var btn = e.target.closest("button[data-del-score]");
+        if (!btn) return;
+        var id = btn.getAttribute("data-del-score");
+        scoresList = scoresList.filter(function (r) { return r.id !== id; });
+        saveScores();
+        renderScores();
+      });
+
+      /* Init */
+      refreshAllViews(false);
+      buildQuiz();
+      renderScores();
+    })();
+  </script>
+</body>
+</html>
